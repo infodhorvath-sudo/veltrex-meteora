@@ -39,17 +39,17 @@ and not financial advice.
 `src/veltrex_meteora/`: `addresses`, `bins`, `models`, `client`, `store`, `ingest`, `scanner`,
 `data_quality`, `lp_market`, `lp_sim`, `lp_strategies`, `research`, `lp_paper`, `rent_accounting`.
 
-## Example
+## Examples
 
-Replay three range strategies on the last 14 days of a pool (public data, needs network):
+Three scripts in `examples/` read public data (needs network). Full guide: https://infodhorvath-sudo.github.io/veltrex-meteora/
 
 ```
-PYTHONPATH=src python examples/simulate_range.py            # SOL-USDC
-PYTHONPATH=src python examples/simulate_range.py <POOL> 30  # any DLMM pool, 30 days
+python examples/scan_pools.py 10            # rank the 10 busiest pools on fee yield after costs
+python examples/audit_pool.py <POOL> 14     # check a pool's hourly history before trusting it
+python examples/simulate_range.py <POOL> 14 # replay three range strategies vs holding
 ```
 
-It prints net return, return of simply holding the starting tokens, fees, costs, rebalances and
-time in range for each strategy. All figures are simulated and estimated.
+All figures are labelled observed, estimated, simulated or scenario.
 
 ## Tests
 
