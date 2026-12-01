@@ -1,0 +1,25 @@
+name: publish
+# Publishes to PyPI when a version tag (v*) is pushed. Uses PyPI trusted publishing: no token is
+# stored anywhere. One-time setup on pypi.org: add a pending publisher for project
+# "veltrex-meteora", owner "infodhorvath-sudo", repository "veltrex-meteora", workflow
+# "publish.yml", environment "pypi".
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pytest uv
+      - run: PYTHONPATH=src pytest -q
+      - run: uv build
+      - uses: pypa/gh-action-pypi-publish@release/v1
