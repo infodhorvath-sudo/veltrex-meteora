@@ -1,5 +1,7 @@
 # veltrex-meteora
 
+[![tests](https://github.com/infodhorvath-sudo/veltrex-meteora/actions/workflows/tests.yml/badge.svg)](https://github.com/infodhorvath-sudo/veltrex-meteora/actions/workflows/tests.yml)
+
 Read-only tooling for research on [Meteora](https://docs.meteora.ag/) DLMM (Solana) liquidity pools.
 Pure Python standard library, no third-party runtime dependencies, Python 3.13+.
 
@@ -29,6 +31,18 @@ and not financial advice.
 
 `src/veltrex_meteora/`: `addresses`, `bins`, `models`, `client`, `store`, `ingest`, `scanner`,
 `data_quality`, `lp_market`, `lp_sim`, `lp_strategies`, `research`, `lp_paper`, `rent_accounting`.
+
+## Example
+
+Replay three range strategies on the last 14 days of a pool (public data, needs network):
+
+```
+PYTHONPATH=src python examples/simulate_range.py            # SOL-USDC
+PYTHONPATH=src python examples/simulate_range.py <POOL> 30  # any DLMM pool, 30 days
+```
+
+It prints net return, return of simply holding the starting tokens, fees, costs, rebalances and
+time in range for each strategy. All figures are simulated and estimated.
 
 ## Tests
 
