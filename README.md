@@ -1,9 +1,16 @@
 # veltrex-meteora
 
 [![tests](https://github.com/infodhorvath-sudo/veltrex-meteora/actions/workflows/tests.yml/badge.svg)](https://github.com/infodhorvath-sudo/veltrex-meteora/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/veltrex-meteora)](https://pypi.org/project/veltrex-meteora/)
 
 Read-only tooling for research on [Meteora](https://docs.meteora.ag/) DLMM (Solana) liquidity pools.
 Pure Python standard library, no third-party runtime dependencies, Python 3.13+.
+
+## Install
+
+```
+pip install veltrex-meteora
+```
 
 ## What it does
 
