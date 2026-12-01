@@ -4,7 +4,10 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -13,3 +16,8 @@ jobs:
       - run: pip install pytest ruff==0.17.0
       - run: ruff check .
       - run: PYTHONPATH=src pytest -q
+      - name: install the built package and import it
+        run: |
+          pip install .
+          cd /
+          python -c "import veltrex_meteora.client, veltrex_meteora.lp_sim; print('ok')"
