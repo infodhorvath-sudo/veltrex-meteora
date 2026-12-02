@@ -12,6 +12,9 @@ a liquidity range strategy on recorded history before any money is involved.
 Source: <https://github.com/infodhorvath-sudo/veltrex-meteora> ·
 Package: <https://pypi.org/project/veltrex-meteora/>
 
+**Daily page: [Meteora DLMM pools, advertised APY vs fee yield after costs](pools.md)**. It
+covers the top 50 pools and is updated every day, with an open dataset in [`data/`](https://github.com/infodhorvath-sudo/veltrex-meteora/tree/main/docs/data).
+
 ## Install
 
 ```

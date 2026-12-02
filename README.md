@@ -6,6 +6,9 @@
 Read-only tooling for research on [Meteora](https://docs.meteora.ag/) DLMM (Solana) liquidity pools.
 Pure Python standard library, no third-party runtime dependencies, Python 3.13+.
 
+Daily page: [Meteora DLMM pools, advertised APY vs fee yield after costs](https://infodhorvath-sudo.github.io/veltrex-meteora/pools.html)
+(top 50 pools, open dataset in `docs/data/`).
+
 ## Install
 
 ```
