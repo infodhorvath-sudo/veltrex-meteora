@@ -100,6 +100,13 @@ class UrllibTransport:
         self._user_agent = user_agent
 
     def get_json(self, url: str) -> tuple[int, Mapping[str, str], Any]:
+        status, headers, body = self.get_raw(url)
+        if status < 400:  # urllib returned it: the body must be JSON
+            return status, headers, _loads(body)
+        return status, headers, _loads(body or b"null", tolerant=True)
+
+    def get_raw(self, url: str) -> tuple[int, Mapping[str, str], bytes]:
+        """The response body as received, so it can be recorded byte for byte."""
         if not url.startswith(BASE_URL + "/"):
             raise MeteoraApiError(f"refusing to fetch outside {BASE_URL}")
         request = urllib.request.Request(
@@ -109,10 +116,9 @@ class UrllibTransport:
         )
         try:
             with _OPENER.open(request, timeout=self._timeout) as response:
-                body = response.read()
-                return response.status, dict(response.headers), _loads(body)
+                return response.status, dict(response.headers), response.read()
         except urllib.error.HTTPError as exc:
-            return exc.code, dict(exc.headers), _loads(exc.read() or b"null", tolerant=True)
+            return exc.code, dict(exc.headers), exc.read()
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             raise MeteoraApiError(f"network error: {exc}") from exc
 

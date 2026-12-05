@@ -44,7 +44,10 @@ and not financial advice.
 
 ## Examples
 
-Three scripts in `examples/` read public data (needs network). Full guide: https://infodhorvath-sudo.github.io/veltrex-meteora/
+Three scripts in `examples/` read public data. Full guide: https://infodhorvath-sudo.github.io/veltrex-meteora/
+
+No network? Add `--offline`: each script replays a recorded API response bundled in
+`examples/fixtures/` (recorded 2026-12-05, default arguments). CI runs all three this way.
 
 ```
 python examples/scan_pools.py 10            # rank the 10 busiest pools on fee yield after costs

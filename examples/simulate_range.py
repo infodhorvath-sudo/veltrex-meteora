@@ -1,9 +1,12 @@
 """Replay three LP range strategies on a Meteora DLMM pool's recent hourly history.
 
-    python examples/simulate_range.py [POOL_ADDRESS] [DAYS]
+    python examples/simulate_range.py [POOL_ADDRESS] [DAYS] [--offline]
 
 Default pool: SOL-USDC. Reads public data only (no key, no wallet). Results are SIMULATED and
 ESTIMATED: fee share and costs come from the stated assumptions, not from a real position.
+
+Add ``--offline`` to replay the bundled recording (default arguments only, no network);
+``--record`` refreshes that recording from the live API.
 """
 
 from __future__ import annotations
@@ -11,21 +14,23 @@ from __future__ import annotations
 import sys
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
+from pathlib import Path
 
-from veltrex_meteora.client import MeteoraClient
 from veltrex_meteora.lp_market import build_bars, build_pool_spec
 from veltrex_meteora.lp_sim import simulate
 from veltrex_meteora.lp_strategies import DynamicRebalance, StaticRange, VolatilityRange
+from veltrex_meteora.replay import example_client
 
 SOL_USDC = "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6"
+CASSETTE = Path(__file__).resolve().parent / "fixtures" / "simulate_range.json"
 
 
 def main() -> None:
-    address = sys.argv[1] if len(sys.argv) > 1 else SOL_USDC
-    days = int(sys.argv[2]) if len(sys.argv) > 2 else 14
-    client = MeteoraClient()
+    live_now = datetime.now(UTC).replace(minute=0, second=0, microsecond=0)
+    client, end, args, recorder = example_client(sys.argv[1:], CASSETTE, live_now)
+    address = args[0] if args else SOL_USDC
+    days = int(args[1]) if len(args) > 1 else 14
     pool = client.get_pool(address)
-    end = datetime.now(UTC).replace(minute=0, second=0, microsecond=0)
     warm_start, start = end - timedelta(days=days + 3), end - timedelta(days=days)
     candles = client.get_ohlcv_range(address, "1h", warm_start, end)
     buckets = client.get_volume_range(address, "24h", warm_start - timedelta(days=1), end)
@@ -54,6 +59,8 @@ def main() -> None:
     print(
         "\nCapital 1,000 in the quote token; 'vs hold' compares with holding the starting tokens."
     )
+    if recorder:
+        recorder.save(CASSETTE, end)
 
 
 if __name__ == "__main__":

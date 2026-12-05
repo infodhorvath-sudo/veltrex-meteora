@@ -26,6 +26,10 @@ pip install veltrex-meteora
 The scripts are in [`examples/`](https://github.com/infodhorvath-sudo/veltrex-meteora/tree/main/examples).
 They read the public Meteora DLMM Data API (`https://dlmm.datapi.meteora.ag`, no key needed).
 
+To try them without a network, add `--offline`: the script replays the API responses recorded in
+`examples/fixtures/` (2026-12-05, default arguments) and prints the same output as that live run.
+`--record` refreshes a recording.
+
 ### 1. Scan pools
 
 ```

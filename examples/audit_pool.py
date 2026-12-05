@@ -1,30 +1,35 @@
 """Audit a Meteora DLMM pool's hourly history before trusting it for a backtest.
 
-    python examples/audit_pool.py [POOL_ADDRESS] [DAYS]
+    python examples/audit_pool.py [POOL_ADDRESS] [DAYS] [--offline]
 
 Default pool: SOL-USDC. Fetches the last DAYS of hourly candles and daily volume from the public
 Data API and checks coverage, gaps, timestamp alignment, hourly-vs-daily volume reconciliation and
 pool activity. Every gap is re-asked from the source to tell a collection failure from an hour the
 source itself does not have. A missing bar is never filled.
+
+Add ``--offline`` to replay the bundled recording (default arguments only, no network);
+``--record`` refreshes that recording from the live API.
 """
 
 from __future__ import annotations
 
 import sys
 from datetime import UTC, datetime, timedelta
+from pathlib import Path
 
-from veltrex_meteora.client import MeteoraClient
 from veltrex_meteora.data_quality import HOUR, Gap, evaluate
+from veltrex_meteora.replay import example_client
 
 SOL_USDC = "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6"
+CASSETTE = Path(__file__).resolve().parent / "fixtures" / "audit_pool.json"
 
 
 def main() -> None:
-    address = sys.argv[1] if len(sys.argv) > 1 else SOL_USDC
-    days = int(sys.argv[2]) if len(sys.argv) > 2 else 14
-    client = MeteoraClient()
+    live_now = datetime.now(UTC).replace(minute=0, second=0, microsecond=0)
+    client, end, args, recorder = example_client(sys.argv[1:], CASSETTE, live_now)
+    address = args[0] if args else SOL_USDC
+    days = int(args[1]) if len(args) > 1 else 14
     pool = client.get_pool(address)
-    end = datetime.now(UTC).replace(minute=0, second=0, microsecond=0)
     start = end - timedelta(days=days)
     candles = client.get_ohlcv_range(address, "1h", start, end)
     buckets = client.get_volume_range(address, "24h", start - timedelta(days=1), end)
@@ -62,6 +67,8 @@ def main() -> None:
         print(f"  {'PASS' if ok else 'FAIL'}  {name}")
     verdict = "ELIGIBLE" if audit.eligible else "NOT ELIGIBLE"
     print(f"\n{verdict} for a confirmatory study under the default thresholds.")
+    if recorder:
+        recorder.save(CASSETTE, end)
 
 
 if __name__ == "__main__":
