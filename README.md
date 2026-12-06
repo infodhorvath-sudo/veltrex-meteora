@@ -20,6 +20,8 @@ pip install veltrex-meteora
 - Fetches public pool, OHLCV and volume data from the official Meteora DLMM Data API
   (`https://dlmm.datapi.meteora.ag`, no key) and stores observations locally (append-only JSONL/JSON).
 - DLMM bin math: bin id and price conversion, bin ranges.
+- On-chain reader: a pool's bins, reserves and active bin read straight from Solana through a
+  public RPC (read methods only, no key), and a check of the Data API against the chain.
 - Pool scanner: gates and observed-vs-estimated-vs-scenario yield figures (no APR ranking).
 - Data-quality audit of recorded history (coverage, gaps, reconciliation).
 - Deterministic paper liquidity-provision simulator with rebalancing rules, fee model, optional
@@ -39,20 +41,21 @@ and not financial advice.
 
 ## Layout
 
-`src/veltrex_meteora/`: `addresses`, `bins`, `models`, `client`, `store`, `ingest`, `scanner`,
+`src/veltrex_meteora/`: `addresses`, `bins`, `models`, `client`, `onchain`, `store`, `ingest`, `scanner`,
 `data_quality`, `lp_market`, `lp_sim`, `lp_strategies`, `research`, `lp_paper`, `rent_accounting`.
 
 ## Examples
 
-Three scripts in `examples/` read public data. Full guide: https://infodhorvath-sudo.github.io/veltrex-meteora/
+Four scripts in `examples/` read public data. Full guide: https://infodhorvath-sudo.github.io/veltrex-meteora/
 
 No network? Add `--offline`: each script replays a recorded API response bundled in
-`examples/fixtures/` (recorded 2026-12-05, default arguments). CI runs all three this way.
+`examples/fixtures/` (recorded 2026-12-05; `check_onchain` 2026-12-06, 5 pools). CI runs all four this way.
 
 ```
 python examples/scan_pools.py 10            # rank the 10 busiest pools on fee yield after costs
 python examples/audit_pool.py <POOL> 14     # check a pool's hourly history before trusting it
 python examples/simulate_range.py <POOL> 14 # replay three range strategies vs holding
+python examples/check_onchain.py 20         # check the API against the chain for the 20 largest pools
 ```
 
 All figures are labelled observed, estimated, simulated or scenario.

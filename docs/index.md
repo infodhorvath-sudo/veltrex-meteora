@@ -21,7 +21,7 @@ covers the top 50 pools and is updated every day, with an open dataset in [`data
 pip install veltrex-meteora
 ```
 
-## Three worked examples
+## Four worked examples
 
 The scripts are in [`examples/`](https://github.com/infodhorvath-sudo/veltrex-meteora/tree/main/examples).
 They read the public Meteora DLMM Data API (`https://dlmm.datapi.meteora.ag`, no key needed).
@@ -79,6 +79,25 @@ Replays three rules on the same hourly bars:
 Each result is compared with simply holding the starting tokens. The output shows net return,
 fees, costs, rebalances and time in range.
 
+### 4. Check the API against the chain
+
+```
+python examples/check_onchain.py 20
+```
+
+Reads each of the 20 largest pools directly from Solana through a public RPC
+(`https://api.mainnet-beta.solana.com` by default; pass another URL as the second argument): the
+pool account, every bin array and the two reserve token accounts. Only read methods are sent, and
+no key is used. Three checks per pool:
+
+- the reserves on chain against the API's token amounts, within 0.5 % of the pool's TVL;
+- the active bin on chain against the API price, within 0.5 % in price (at least one bin);
+- the liquidity in the bins never exceeds the reserves.
+
+The bins hold a little less than the reserves; the difference is fees not yet claimed. On
+2026-12-06 all 20 pools passed: [report](onchain_check_2026-12-06.md). With `--offline` the script
+replays a recording of the 5 largest pools (the bin arrays of 20 pools are about 12 MB).
+
 ## Modules
 
 | Module | What it does |
@@ -86,6 +105,7 @@ fees, costs, rebalances and time in range.
 | `client` | `MeteoraClient`: pools, OHLCV, volume history, protocol metrics; rate-limited, redirects refused, addresses validated |
 | `store`, `ingest` | append-only local JSONL/JSON store of observations; `record_pools`, `scan_live` |
 | `bins` | DLMM bin id ↔ price, bin ranges, range width (formulas from the Meteora docs) |
+| `onchain` | `read_pool`, `compare_with_api`: pool, bin arrays and reserves from a public Solana RPC, read methods only |
 | `scanner` | `scan_pool`, `scan_all`, `ScanConfig`: gates, flags, observed vs estimated vs scenario yield |
 | `data_quality` | `evaluate`, `audit_candles`, `reconcile_volume`, `DataQualityThresholds` |
 | `lp_market` | turns recorded candles and volume into simulator bars and a pool spec |

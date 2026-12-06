@@ -58,7 +58,7 @@ def test_replay_refuses_a_url_it_does_not_have(tmp_path: Path) -> None:
         replay.get_json(BASE_URL + "/pools/x")
 
 
-@pytest.mark.parametrize("name", ["scan_pools", "audit_pool", "simulate_range"])
+@pytest.mark.parametrize("name", ["scan_pools", "audit_pool", "simulate_range", "check_onchain"])
 def test_example_runs_offline_without_network(
     name: str, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
