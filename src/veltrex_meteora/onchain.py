@@ -135,7 +135,7 @@ class UrllibRpcTransport:
             self.url,
             data=data,
             method="POST",
-            headers={"Content-Type": "application/json", "User-Agent": "veltrex-meteora/0.1"},
+            headers={"Content-Type": "application/json", "User-Agent": "veltrex-meteora/0.2"},
         )
         opener = urllib.request.build_opener(_NoRedirect)
         try:

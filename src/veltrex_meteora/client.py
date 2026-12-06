@@ -95,7 +95,7 @@ class UrllibTransport:
     """Real HTTP GET transport. Cannot send a request body or credentials; never follows a
     redirect."""
 
-    def __init__(self, timeout: int = 20, user_agent: str = "veltrex-meteora/0.1 research") -> None:
+    def __init__(self, timeout: int = 20, user_agent: str = "veltrex-meteora/0.2 research") -> None:
         self._timeout = timeout
         self._user_agent = user_agent
 
