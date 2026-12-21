@@ -25,9 +25,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "98.21",
+    "hourly_coverage_pct": "98.81",
     "label": "MEASURED",
-    "longest_gap_hours": 3,
+    "longest_gap_hours": 1,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "60.73"
    },
@@ -65,7 +65,7 @@
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -74,24 +74,24 @@
      "base_fee_pct": "1.0000",
      "bin_step": 100,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0001",
-     "fees_24h_usd": "21.8776",
+     "fee_tvl_24h_pct": "0.0000",
+     "fees_24h_usd": "17.3155",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "1.8950",
       "days_with_volume": 14,
-      "hourly_candles": 166,
+      "hourly_candles": 167,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "3.0668",
       "price_range_pct": "0.0000"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 490,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0001",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0212",
-     "tvl_usd": "37618392.4654",
-     "volume_24h_usd": "2426.9487",
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0168",
+     "tvl_usd": "37618924.4304",
+     "volume_24h_usd": "1923.6436",
      "volume_to_tvl_24h": "0.0001"
     },
     "pair": "YZY-USDC",
@@ -166,7 +166,7 @@
     "exclusions": [
      "insufficient data to estimate net yield"
     ],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -191,7 +191,7 @@
      "pool_age_days": 702,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "8887831.9945",
+     "tvl_usd": "8887135.5815",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
@@ -252,15 +252,15 @@
      "cost_per_rebalance_usd": "0.4200",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0009",
-     "net_daily_yield_pct": "-0.0111",
+     "net_daily_yield_pct": "0.0009",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.2857",
-     "realized_daily_volatility_pct": "4.1305",
-     "rebalance_cost_per_day_pct": "0.0120",
+     "range_exits_per_day": "0.0000",
+     "realized_daily_volatility_pct": "4.1296",
+     "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDT: freeze authority enabled (verified token)"
     ],
@@ -269,8 +269,8 @@
      "base_fee_pct": "0.0300",
      "bin_step": 16,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0011",
-     "fees_24h_usd": "82.1661",
+     "fee_tvl_24h_pct": "0.0009",
+     "fees_24h_usd": "70.5937",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -283,24 +283,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 164,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0011",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.3982",
-     "tvl_usd": "7546414.5183",
-     "volume_24h_usd": "298775.8092",
-     "volume_to_tvl_24h": "0.0396"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0009",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.3427",
+     "tvl_usd": "7532433.3242",
+     "volume_24h_usd": "253842.1302",
+     "volume_to_tvl_24h": "0.0337"
     },
     "pair": "ANTFUN-USDT",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0111",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0118",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0115",
+     "net_daily_yield_pct_if_100pct_persists": "0.0009",
+     "net_daily_yield_pct_if_25pct_persists": "0.0002",
+     "net_daily_yield_pct_if_50pct_persists": "0.0005",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0033",
+    "score": "0.0003",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0111",
+     "net_daily_yield_pct": "0.0009",
      "risk_factor": "0.8500",
      "stability_factor": "0.3468"
     },
@@ -319,9 +319,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "99.40",
+    "hourly_coverage_pct": "100.00",
     "label": "MEASURED",
-    "longest_gap_hours": 1,
+    "longest_gap_hours": 0,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "49.85"
    },
@@ -347,19 +347,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0002",
+     "conservative_daily_fee_yield_pct": "0.0003",
      "cost_per_rebalance_usd": "7.7700",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0007",
-     "net_daily_yield_pct": "0.0002",
+     "net_daily_yield_pct": "0.0003",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "5.8295",
+     "realized_daily_volatility_pct": "5.6660",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -368,38 +368,38 @@
      "base_fee_pct": "1.5000",
      "bin_step": 100,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0002",
-     "fees_24h_usd": "14.9328",
+     "fee_tvl_24h_pct": "0.0003",
+     "fees_24h_usd": "19.4358",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.7841",
       "days_with_volume": 14,
-      "hourly_candles": 168,
+      "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "45.1191",
-      "price_range_pct": "40.2577"
+      "price_range_pct": "33.4504"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 700,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0002",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0836",
-     "tvl_usd": "6522319.1685",
-     "volume_24h_usd": "1244.2509",
-     "volume_to_tvl_24h": "0.0002"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0003",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.1111",
+     "tvl_usd": "6387238.4247",
+     "volume_24h_usd": "1616.0835",
+     "volume_to_tvl_24h": "0.0003"
     },
     "pair": "MELANIA-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0002",
+     "net_daily_yield_pct_if_100pct_persists": "0.0003",
      "net_daily_yield_pct_if_25pct_persists": "0.0001",
-     "net_daily_yield_pct_if_50pct_persists": "0.0001",
+     "net_daily_yield_pct_if_50pct_persists": "0.0002",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
     "score": "0.0001",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0002",
+     "net_daily_yield_pct": "0.0003",
      "risk_factor": "0.8500",
      "stability_factor": "0.5605"
     },
@@ -412,15 +412,15 @@
     "checks": {
      "activity": false,
      "alignment": true,
-     "coverage": false,
+     "coverage": true,
      "longest_gap": true,
      "no_collection_failure": true,
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "98.21",
+    "hourly_coverage_pct": "100.00",
     "label": "MEASURED",
-    "longest_gap_hours": 2,
+    "longest_gap_hours": 0,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "12.48"
    },
@@ -446,19 +446,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0009",
+     "conservative_daily_fee_yield_pct": "0.0010",
      "cost_per_rebalance_usd": "0.3200",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0010",
-     "net_daily_yield_pct": "0.0009",
+     "net_daily_yield_pct": "0.0010",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "0.0269",
+     "realized_daily_volatility_pct": "0.0260",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "JupUSD: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -468,38 +468,38 @@
      "base_fee_pct": "0.0100",
      "bin_step": 1,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0009",
-     "fees_24h_usd": "34.8966",
+     "fee_tvl_24h_pct": "0.0014",
+     "fees_24h_usd": "54.6513",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.8644",
       "days_with_volume": 14,
-      "hourly_candles": 166,
+      "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "38.7688",
       "price_range_pct": "0.0400"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 360,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0009",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.3381",
-     "tvl_usd": "3773400.6164",
-     "volume_24h_usd": "387668.0522",
-     "volume_to_tvl_24h": "0.1027"
+     "pool_age_days": 361,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0014",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.5301",
+     "tvl_usd": "3773258.1656",
+     "volume_24h_usd": "607011.0745",
+     "volume_to_tvl_24h": "0.1609"
     },
     "pair": "JupUSD-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0009",
-     "net_daily_yield_pct_if_25pct_persists": "0.0002",
+     "net_daily_yield_pct_if_100pct_persists": "0.0010",
+     "net_daily_yield_pct_if_25pct_persists": "0.0003",
      "net_daily_yield_pct_if_50pct_persists": "0.0005",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0003",
+    "score": "0.0004",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0009",
+     "net_daily_yield_pct": "0.0010",
      "risk_factor": "0.7000",
      "stability_factor": "0.5364"
     },
@@ -546,19 +546,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0591",
+     "conservative_daily_fee_yield_pct": "0.0732",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.2304",
-     "net_daily_yield_pct": "0.0410",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.2312",
+     "net_daily_yield_pct": "0.0551",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.1429",
-     "realized_daily_volatility_pct": "4.8855",
+     "realized_daily_volatility_pct": "4.8821",
      "rebalance_cost_per_day_pct": "0.0181",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "MU: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -568,8 +568,8 @@
      "base_fee_pct": "0.2000",
      "bin_step": 20,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0591",
-     "fees_24h_usd": "1922.6214",
+     "fee_tvl_24h_pct": "0.0732",
+     "fees_24h_usd": "2374.2636",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -582,24 +582,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 181,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0591",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "24.0746",
-     "tvl_usd": "3252235.4341",
-     "volume_24h_usd": "1059315.5686",
-     "volume_to_tvl_24h": "0.3257"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0732",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "30.6333",
+     "tvl_usd": "3241812.1539",
+     "volume_24h_usd": "1309040.7113",
+     "volume_to_tvl_24h": "0.4038"
     },
     "pair": "MU-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0410",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0034",
-     "net_daily_yield_pct_if_50pct_persists": "0.0114",
+     "net_daily_yield_pct_if_100pct_persists": "0.0551",
+     "net_daily_yield_pct_if_25pct_persists": "0.0002",
+     "net_daily_yield_pct_if_50pct_persists": "0.0185",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0140",
+    "score": "0.0189",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0410",
+     "net_daily_yield_pct": "0.0551",
      "risk_factor": "0.7000",
      "stability_factor": "0.4892"
     },
@@ -646,19 +646,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0240",
+     "conservative_daily_fee_yield_pct": "0.0255",
      "cost_per_rebalance_usd": "0.7700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0348",
-     "net_daily_yield_pct": "-0.0200",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0351",
+     "net_daily_yield_pct": "-0.0075",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.5714",
-     "realized_daily_volatility_pct": "5.8559",
-     "rebalance_cost_per_day_pct": "0.0440",
+     "range_exits_per_day": "0.4286",
+     "realized_daily_volatility_pct": "4.9466",
+     "rebalance_cost_per_day_pct": "0.0330",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -667,8 +667,8 @@
      "base_fee_pct": "0.1000",
      "bin_step": 10,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0240",
-     "fees_24h_usd": "749.9647",
+     "fee_tvl_24h_pct": "0.0255",
+     "fees_24h_usd": "788.5413",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -677,28 +677,28 @@
       "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "1085.7813",
-      "price_range_pct": "19.7110"
+      "price_range_pct": "17.8118"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 701,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0240",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "9.1589",
-     "tvl_usd": "3123240.0842",
-     "volume_24h_usd": "740544.3707",
-     "volume_to_tvl_24h": "0.2371"
+     "pool_age_days": 702,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0255",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "9.7563",
+     "tvl_usd": "3091344.7378",
+     "volume_24h_usd": "782663.9146",
+     "volume_to_tvl_24h": "0.2532"
     },
     "pair": "TRUMP-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0200",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0380",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0320",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0075",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0266",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0202",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0101",
+    "score": "-0.0038",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0200",
+     "net_daily_yield_pct": "-0.0075",
      "risk_factor": "0.8500",
      "stability_factor": "0.5918"
     },
@@ -717,9 +717,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "85.71",
+    "hourly_coverage_pct": "83.33",
     "label": "MEASURED",
-    "longest_gap_hours": 13,
+    "longest_gap_hours": 15,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "1.73"
    },
@@ -749,15 +749,15 @@
      "cost_per_rebalance_usd": "0.7700",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0000",
-     "net_daily_yield_pct": "-0.0129",
+     "net_daily_yield_pct": "-0.0133",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.1678",
+     "range_exits_per_day": "0.1727",
      "realized_daily_volatility_pct": "0.0000",
-     "rebalance_cost_per_day_pct": "0.0129",
+     "rebalance_cost_per_day_pct": "0.0133",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -773,31 +773,31 @@
       "daily_buckets": 15,
       "daily_fee_variation": null,
       "days_with_volume": 6,
-      "hourly_candles": 144,
+      "hourly_candles": 140,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "0.0000",
       "price_range_pct": "30.9083"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 701,
+     "pool_age_days": 702,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "2762167.2308",
+     "tvl_usd": "2761982.4983",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
     "pair": "TRUMP-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0129",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0129",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0129",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0133",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0133",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0133",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0110",
+    "score": "-0.0113",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0129",
+     "net_daily_yield_pct": "-0.0133",
      "risk_factor": "0.8500",
      "stability_factor": "1.0000"
     },
@@ -816,9 +816,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "94.64",
+    "hourly_coverage_pct": "97.62",
     "label": "MEASURED",
-    "longest_gap_hours": 5,
+    "longest_gap_hours": 4,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "48.21"
    },
@@ -848,15 +848,15 @@
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0002",
-     "net_daily_yield_pct": "-0.0191",
+     "net_daily_yield_pct": "0.0001",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.1509",
-     "realized_daily_volatility_pct": "2.4677",
-     "rebalance_cost_per_day_pct": "0.0192",
+     "range_exits_per_day": "0.0000",
+     "realized_daily_volatility_pct": "2.3963",
+     "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "FO: not verified",
      "USDT: freeze authority enabled (verified token)"
@@ -867,13 +867,13 @@
      "bin_step": 100,
      "dynamic_fee_pct": "0.0000",
      "fee_tvl_24h_pct": "0.0001",
-     "fees_24h_usd": "1.3498",
+     "fees_24h_usd": "2.4791",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.7968",
       "days_with_volume": 14,
-      "hourly_candles": 160,
+      "hourly_candles": 165,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "3.7043",
       "price_range_pct": "12.6825"
@@ -881,23 +881,23 @@
      "label": "API_OBSERVED",
      "pool_age_days": 614,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0001",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0215",
-     "tvl_usd": "2289491.6479",
-     "volume_24h_usd": "749.5504",
-     "volume_to_tvl_24h": "0.0003"
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0395",
+     "tvl_usd": "2289279.4896",
+     "volume_24h_usd": "1377.1653",
+     "volume_to_tvl_24h": "0.0006"
     },
     "pair": "FO-USDT",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0191",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0192",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0191",
+     "net_daily_yield_pct_if_100pct_persists": "0.0001",
+     "net_daily_yield_pct_if_25pct_persists": "0.0000",
+     "net_daily_yield_pct_if_50pct_persists": "0.0001",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0074",
+    "score": "0.0000",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0191",
+     "net_daily_yield_pct": "0.0001",
      "risk_factor": "0.7000",
      "stability_factor": "0.5565"
     },
@@ -944,19 +944,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.2369",
+     "conservative_daily_fee_yield_pct": "0.2428",
      "cost_per_rebalance_usd": "0.4700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.2369",
-     "net_daily_yield_pct": "0.2369",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.2428",
+     "net_daily_yield_pct": "0.2428",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.6464",
+     "realized_daily_volatility_pct": "3.7322",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -964,9 +964,9 @@
     "observed": {
      "base_fee_pct": "0.0400",
      "bin_step": 4,
-     "dynamic_fee_pct": "0.0001",
-     "fee_tvl_24h_pct": "0.2740",
-     "fees_24h_usd": "5901.7505",
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.2767",
+     "fees_24h_usd": "5815.3135",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -979,24 +979,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 996,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2740",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "171.5271",
-     "tvl_usd": "2153579.1652",
-     "volume_24h_usd": "12616322.1117",
-     "volume_to_tvl_24h": "5.8583"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2767",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "174.2146",
+     "tvl_usd": "2101290.3229",
+     "volume_24h_usd": "12294773.7575",
+     "volume_to_tvl_24h": "5.8511"
     },
     "pair": "SOL-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.2369",
-     "net_daily_yield_pct_if_25pct_persists": "0.0592",
-     "net_daily_yield_pct_if_50pct_persists": "0.1185",
+     "net_daily_yield_pct_if_100pct_persists": "0.2428",
+     "net_daily_yield_pct_if_25pct_persists": "0.0607",
+     "net_daily_yield_pct_if_50pct_persists": "0.1214",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.1163",
+    "score": "0.1192",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.2369",
+     "net_daily_yield_pct": "0.2428",
      "risk_factor": "0.8500",
      "stability_factor": "0.5777"
     },
@@ -1043,19 +1043,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0010",
+     "conservative_daily_fee_yield_pct": "0.0015",
      "cost_per_rebalance_usd": "0.3200",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0015",
-     "net_daily_yield_pct": "0.0010",
+     "net_daily_yield_pct": "0.0015",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "2.4724",
+     "realized_daily_volatility_pct": "2.4536",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "CTM: not verified"
     ],
@@ -1064,8 +1064,8 @@
      "base_fee_pct": "0.0100",
      "bin_step": 80,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0010",
-     "fees_24h_usd": "20.6614",
+     "fee_tvl_24h_pct": "0.0015",
+     "fees_24h_usd": "29.6347",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -1078,24 +1078,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 264,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0010",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.3615",
-     "tvl_usd": "2090179.0810",
-     "volume_24h_usd": "228267.8852",
-     "volume_to_tvl_24h": "0.1092"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0015",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.5333",
+     "tvl_usd": "2033686.1655",
+     "volume_24h_usd": "327964.6845",
+     "volume_to_tvl_24h": "0.1613"
     },
     "pair": "CTM-SOL",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0010",
-     "net_daily_yield_pct_if_25pct_persists": "0.0002",
-     "net_daily_yield_pct_if_50pct_persists": "0.0005",
+     "net_daily_yield_pct_if_100pct_persists": "0.0015",
+     "net_daily_yield_pct_if_25pct_persists": "0.0004",
+     "net_daily_yield_pct_if_50pct_persists": "0.0007",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0006",
+    "score": "0.0008",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0010",
+     "net_daily_yield_pct": "0.0015",
      "risk_factor": "0.8500",
      "stability_factor": "0.6809"
     },
@@ -1142,19 +1142,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.1315",
+     "conservative_daily_fee_yield_pct": "0.1348",
      "cost_per_rebalance_usd": "0.7700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.1315",
-     "net_daily_yield_pct": "0.1315",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.1348",
+     "net_daily_yield_pct": "0.1348",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.7219",
+     "realized_daily_volatility_pct": "3.7920",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -1162,9 +1162,9 @@
     "observed": {
      "base_fee_pct": "0.1000",
      "bin_step": 10,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.1563",
-     "fees_24h_usd": "3191.5693",
+     "dynamic_fee_pct": "0.0004",
+     "fee_tvl_24h_pct": "0.1666",
+     "fees_24h_usd": "3319.1844",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -1177,123 +1177,26 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 953,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1563",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "76.8315",
-     "tvl_usd": "2042031.2605",
-     "volume_24h_usd": "3215038.1029",
-     "volume_to_tvl_24h": "1.5744"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1666",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "83.5829",
+     "tvl_usd": "1992595.5700",
+     "volume_24h_usd": "3349231.3817",
+     "volume_to_tvl_24h": "1.6808"
     },
     "pair": "SOL-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.1315",
-     "net_daily_yield_pct_if_25pct_persists": "0.0329",
-     "net_daily_yield_pct_if_50pct_persists": "0.0658",
+     "net_daily_yield_pct_if_100pct_persists": "0.1348",
+     "net_daily_yield_pct_if_25pct_persists": "0.0337",
+     "net_daily_yield_pct_if_50pct_persists": "0.0674",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0690",
+    "score": "0.0707",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.1315",
+     "net_daily_yield_pct": "0.1348",
      "risk_factor": "0.8500",
      "stability_factor": "0.6175"
-    },
-    "status": "RANKED"
-   }
-  },
-  {
-   "address": "81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA",
-   "data_quality": {
-    "checks": {
-     "activity": true,
-     "alignment": true,
-     "coverage": true,
-     "longest_gap": true,
-     "no_collection_failure": true,
-     "volume_reconciliation": false
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "100.00",
-    "label": "MEASURED",
-    "longest_gap_hours": 0,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "32.57"
-   },
-   "pair": "HYPE-SOL",
-   "scan": {
-    "address": "81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.1453",
-     "cost_per_rebalance_usd": "1.2700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.1453",
-     "net_daily_yield_pct": "0.1272",
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.1429",
-     "realized_daily_volatility_pct": "3.5213",
-     "rebalance_cost_per_day_pct": "0.0181",
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "0.2000",
-     "bin_step": 20,
-     "dynamic_fee_pct": "0.0022",
-     "fee_tvl_24h_pct": "0.1834",
-     "fees_24h_usd": "3718.0012",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": "0.4086",
-      "days_with_volume": 14,
-      "hourly_candles": 169,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "2946.1876",
-      "price_range_pct": "17.5670"
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 436,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1834",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "95.1594",
-     "tvl_usd": "2027720.5996",
-     "volume_24h_usd": "2046504.0853",
-     "volume_to_tvl_24h": "1.0093"
-    },
-    "pair": "HYPE-SOL",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.1272",
-     "net_daily_yield_pct_if_25pct_persists": "0.0182",
-     "net_daily_yield_pct_if_50pct_persists": "0.0545",
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": "0.0903",
-    "score_components": {
-     "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.1272",
-     "risk_factor": "1.0000",
-     "stability_factor": "0.7099"
     },
     "status": "RANKED"
    }
@@ -1310,9 +1213,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "100.00",
+    "hourly_coverage_pct": "99.40",
     "label": "MEASURED",
-    "longest_gap_hours": 0,
+    "longest_gap_hours": 1,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "44.22"
    },
@@ -1338,19 +1241,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0244",
+     "conservative_daily_fee_yield_pct": "0.0245",
      "cost_per_rebalance_usd": "0.7700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0244",
-     "net_daily_yield_pct": "0.0244",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0245",
+     "net_daily_yield_pct": "0.0245",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.9821",
+     "realized_daily_volatility_pct": "3.9722",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "SKHY: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -1360,38 +1263,38 @@
      "base_fee_pct": "0.1000",
      "bin_step": 80,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.2020",
-     "fees_24h_usd": "4024.7823",
+     "fee_tvl_24h_pct": "0.2275",
+     "fees_24h_usd": "4506.2943",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "1.3489",
       "days_with_volume": 14,
-      "hourly_candles": 169,
+      "hourly_candles": 168,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "485.7489",
       "price_range_pct": "20.1136"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 163,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2020",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "108.8926",
-     "tvl_usd": "1992213.1517",
-     "volume_24h_usd": "4365369.3791",
-     "volume_to_tvl_24h": "2.1912"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2275",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "129.1756",
+     "tvl_usd": "1981060.2398",
+     "volume_24h_usd": "4895878.9958",
+     "volume_to_tvl_24h": "2.4713"
     },
     "pair": "SKHY-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0244",
+     "net_daily_yield_pct_if_100pct_persists": "0.0245",
      "net_daily_yield_pct_if_25pct_persists": "0.0061",
-     "net_daily_yield_pct_if_50pct_persists": "0.0122",
+     "net_daily_yield_pct_if_50pct_persists": "0.0123",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
     "score": "0.0073",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0244",
+     "net_daily_yield_pct": "0.0245",
      "risk_factor": "0.7000",
      "stability_factor": "0.4257"
     },
@@ -1438,19 +1341,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0177",
+     "conservative_daily_fee_yield_pct": "0.0164",
      "cost_per_rebalance_usd": "1.5200",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0189",
-     "net_daily_yield_pct": "-0.0257",
+     "net_daily_yield_pct": "-0.0053",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.2857",
-     "realized_daily_volatility_pct": "5.5157",
-     "rebalance_cost_per_day_pct": "0.0434",
+     "range_exits_per_day": "0.1429",
+     "realized_daily_volatility_pct": "4.4065",
+     "rebalance_cost_per_day_pct": "0.0217",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "BP: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -1460,8 +1363,8 @@
      "base_fee_pct": "0.2500",
      "bin_step": 50,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0177",
-     "fees_24h_usd": "335.3681",
+     "fee_tvl_24h_pct": "0.0164",
+     "fees_24h_usd": "309.7993",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -1470,28 +1373,28 @@
       "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "357.4555",
-      "price_range_pct": "22.0794"
+      "price_range_pct": "20.8677"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 272,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0177",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "6.6702",
-     "tvl_usd": "1895536.1470",
-     "volume_24h_usd": "143584.5125",
-     "volume_to_tvl_24h": "0.0757"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0164",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "6.1672",
+     "tvl_usd": "1889328.2559",
+     "volume_24h_usd": "132276.7579",
+     "volume_to_tvl_24h": "0.0700"
     },
     "pair": "BP-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0257",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0390",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0346",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0053",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0176",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0135",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0097",
+    "score": "-0.0020",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0257",
+     "net_daily_yield_pct": "-0.0053",
      "risk_factor": "0.7000",
      "stability_factor": "0.5387"
     },
@@ -1499,7 +1402,7 @@
    }
   },
   {
-   "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+   "address": "81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA",
    "data_quality": {
     "checks": {
      "activity": true,
@@ -1510,7 +1413,104 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "99.40",
+    "hourly_coverage_pct": "100.00",
+    "label": "MEASURED",
+    "longest_gap_hours": 0,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "32.57"
+   },
+   "pair": "HYPE-SOL",
+   "scan": {
+    "address": "81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.1585",
+     "cost_per_rebalance_usd": "1.2700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.1585",
+     "net_daily_yield_pct": "0.1404",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.1429",
+     "realized_daily_volatility_pct": "3.5207",
+     "rebalance_cost_per_day_pct": "0.0181",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "0.2000",
+     "bin_step": 20,
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.2190",
+     "fees_24h_usd": "4070.1946",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "0.4086",
+      "days_with_volume": 14,
+      "hourly_candles": 169,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "2946.1876",
+      "price_range_pct": "15.2413"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 436,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2190",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "122.2395",
+     "tvl_usd": "1858281.6977",
+     "volume_24h_usd": "2240891.4237",
+     "volume_to_tvl_24h": "1.2059"
+    },
+    "pair": "HYPE-SOL",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.1404",
+     "net_daily_yield_pct_if_25pct_persists": "0.0215",
+     "net_daily_yield_pct_if_50pct_persists": "0.0611",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.0997",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.1404",
+     "risk_factor": "1.0000",
+     "stability_factor": "0.7099"
+    },
+    "status": "RANKED"
+   }
+  },
+  {
+   "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+   "data_quality": {
+    "checks": {
+     "activity": true,
+     "alignment": true,
+     "coverage": false,
+     "longest_gap": true,
+     "no_collection_failure": true,
+     "volume_reconciliation": false
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "98.81",
     "label": "MEASURED",
     "longest_gap_hours": 1,
     "window_days": 7,
@@ -1538,57 +1538,57 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0658",
+     "conservative_daily_fee_yield_pct": "0.0509",
      "cost_per_rebalance_usd": "1.0200",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0812",
-     "net_daily_yield_pct": "0.0658",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0828",
+     "net_daily_yield_pct": "0.0509",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.0101",
+     "realized_daily_volatility_pct": "2.9832",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [],
     "notes": [],
     "observed": {
      "base_fee_pct": "0.1500",
      "bin_step": 80,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0658",
-     "fees_24h_usd": "893.9076",
+     "dynamic_fee_pct": "0.0001",
+     "fee_tvl_24h_pct": "0.0509",
+     "fees_24h_usd": "677.9633",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.3991",
       "days_with_volume": 14,
-      "hourly_candles": 168,
+      "hourly_candles": 167,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "1103.3760",
       "price_range_pct": "9.1606"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 1056,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0658",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "27.1335",
-     "tvl_usd": "1358656.2997",
-     "volume_24h_usd": "653810.4910",
-     "volume_to_tvl_24h": "0.4812"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0509",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "20.3901",
+     "tvl_usd": "1333178.3899",
+     "volume_24h_usd": "495214.7204",
+     "volume_to_tvl_24h": "0.3715"
     },
     "pair": "JUP-SOL",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0658",
-     "net_daily_yield_pct_if_25pct_persists": "0.0164",
-     "net_daily_yield_pct_if_50pct_persists": "0.0329",
+     "net_daily_yield_pct_if_100pct_persists": "0.0509",
+     "net_daily_yield_pct_if_25pct_persists": "0.0127",
+     "net_daily_yield_pct_if_50pct_persists": "0.0254",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0470",
+    "score": "0.0363",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0658",
+     "net_daily_yield_pct": "0.0509",
      "risk_factor": "1.0000",
      "stability_factor": "0.7147"
     },
@@ -1642,12 +1642,12 @@
      "net_daily_yield_pct": "0.0002",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "4.0908",
+     "realized_daily_volatility_pct": "4.0888",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -1655,9 +1655,9 @@
     "observed": {
      "base_fee_pct": "0.2500",
      "bin_step": 25,
-     "dynamic_fee_pct": "0.0001",
-     "fee_tvl_24h_pct": "0.0006",
-     "fees_24h_usd": "8.4389",
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0007",
+     "fees_24h_usd": "8.9989",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -1670,11 +1670,11 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 389,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0006",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.2297",
-     "tvl_usd": "1342506.1121",
-     "volume_24h_usd": "3657.8578",
-     "volume_to_tvl_24h": "0.0027"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0007",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.2518",
+     "tvl_usd": "1306206.4044",
+     "volume_24h_usd": "3906.2745",
+     "volume_to_tvl_24h": "0.0030"
     },
     "pair": "PENGU-USDC",
     "scenarios": {
@@ -1690,105 +1690,6 @@
      "net_daily_yield_pct": "0.0002",
      "risk_factor": "0.8500",
      "stability_factor": "0.6014"
-    },
-    "status": "RANKED"
-   }
-  },
-  {
-   "address": "BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh",
-   "data_quality": {
-    "checks": {
-     "activity": true,
-     "alignment": true,
-     "coverage": true,
-     "longest_gap": true,
-     "no_collection_failure": true,
-     "volume_reconciliation": false
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "100.00",
-    "label": "MEASURED",
-    "longest_gap_hours": 0,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "31.99"
-   },
-   "pair": "SOL-USDC",
-   "scan": {
-    "address": "BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.0671",
-     "cost_per_rebalance_usd": "1.2700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0671",
-     "net_daily_yield_pct": "0.0671",
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.7685",
-     "rebalance_cost_per_day_pct": "0.0000",
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [
-     "USDC: freeze authority enabled (verified token)"
-    ],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "0.2000",
-     "bin_step": 20,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.1050",
-     "fees_24h_usd": "1329.2758",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": "0.6339",
-      "days_with_volume": 14,
-      "hourly_candles": 169,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "849.5301",
-      "price_range_pct": "15.7027"
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 995,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1050",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "46.6774",
-     "tvl_usd": "1265921.2917",
-     "volume_24h_usd": "704741.1187",
-     "volume_to_tvl_24h": "0.5567"
-    },
-    "pair": "SOL-USDC",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0671",
-     "net_daily_yield_pct_if_25pct_persists": "0.0168",
-     "net_daily_yield_pct_if_50pct_persists": "0.0336",
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": "0.0349",
-    "score_components": {
-     "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0671",
-     "risk_factor": "0.8500",
-     "stability_factor": "0.6120"
     },
     "status": "RANKED"
    }
@@ -1833,19 +1734,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.1340",
+     "conservative_daily_fee_yield_pct": "0.1305",
      "cost_per_rebalance_usd": "0.4700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.1340",
-     "net_daily_yield_pct": "0.1206",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.1305",
+     "net_daily_yield_pct": "0.1305",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.2857",
-     "realized_daily_volatility_pct": "3.3783",
-     "rebalance_cost_per_day_pct": "0.0134",
+     "range_exits_per_day": "0.0000",
+     "realized_daily_volatility_pct": "3.4173",
+     "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "cbBTC: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -1854,9 +1755,9 @@
     "observed": {
      "base_fee_pct": "0.0400",
      "bin_step": 4,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.1357",
-     "fees_24h_usd": "1665.3592",
+     "dynamic_fee_pct": "0.0002",
+     "fee_tvl_24h_pct": "0.1344",
+     "fees_24h_usd": "1692.6686",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -1865,30 +1766,129 @@
       "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "1644.3960",
-      "price_range_pct": "12.1175"
+      "price_range_pct": "11.6700"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 773,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1357",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "64.0745",
-     "tvl_usd": "1226786.1241",
-     "volume_24h_usd": "3446302.2323",
-     "volume_to_tvl_24h": "2.8092"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1344",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "63.2533",
+     "tvl_usd": "1259677.5134",
+     "volume_24h_usd": "3511289.2607",
+     "volume_to_tvl_24h": "2.7875"
     },
     "pair": "cbBTC-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.1206",
-     "net_daily_yield_pct_if_25pct_persists": "0.0201",
-     "net_daily_yield_pct_if_50pct_persists": "0.0536",
+     "net_daily_yield_pct_if_100pct_persists": "0.1305",
+     "net_daily_yield_pct_if_25pct_persists": "0.0326",
+     "net_daily_yield_pct_if_50pct_persists": "0.0653",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0568",
+    "score": "0.0615",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.1206",
+     "net_daily_yield_pct": "0.1305",
      "risk_factor": "0.7000",
      "stability_factor": "0.6729"
+    },
+    "status": "RANKED"
+   }
+  },
+  {
+   "address": "BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh",
+   "data_quality": {
+    "checks": {
+     "activity": true,
+     "alignment": true,
+     "coverage": true,
+     "longest_gap": true,
+     "no_collection_failure": true,
+     "volume_reconciliation": false
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "100.00",
+    "label": "MEASURED",
+    "longest_gap_hours": 0,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "31.99"
+   },
+   "pair": "SOL-USDC",
+   "scan": {
+    "address": "BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.0678",
+     "cost_per_rebalance_usd": "1.2700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0678",
+     "net_daily_yield_pct": "0.0678",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.0000",
+     "realized_daily_volatility_pct": "3.8225",
+     "rebalance_cost_per_day_pct": "0.0000",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [
+     "USDC: freeze authority enabled (verified token)"
+    ],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "0.2000",
+     "bin_step": 20,
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.1103",
+     "fees_24h_usd": "1381.1433",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "0.6339",
+      "days_with_volume": 14,
+      "hourly_candles": 169,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "849.5301",
+      "price_range_pct": "15.7027"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 995,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1103",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "49.5384",
+     "tvl_usd": "1252137.9069",
+     "volume_24h_usd": "733034.6797",
+     "volume_to_tvl_24h": "0.5854"
+    },
+    "pair": "SOL-USDC",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.0678",
+     "net_daily_yield_pct_if_25pct_persists": "0.0170",
+     "net_daily_yield_pct_if_50pct_persists": "0.0339",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.0353",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.0678",
+     "risk_factor": "0.8500",
+     "stability_factor": "0.6120"
     },
     "status": "RANKED"
    }
@@ -1933,19 +1933,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.2006",
+     "conservative_daily_fee_yield_pct": "0.2013",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.2006",
-     "net_daily_yield_pct": "0.2006",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.2013",
+     "net_daily_yield_pct": "0.2013",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "4.1855",
+     "realized_daily_volatility_pct": "4.2234",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -1953,9 +1953,9 @@
     "observed": {
      "base_fee_pct": "0.2000",
      "bin_step": 20,
-     "dynamic_fee_pct": "0.0024",
-     "fee_tvl_24h_pct": "0.2076",
-     "fees_24h_usd": "2542.0941",
+     "dynamic_fee_pct": "0.0001",
+     "fee_tvl_24h_pct": "0.2414",
+     "fees_24h_usd": "2944.7339",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -1968,24 +1968,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 420,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2076",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "113.1800",
-     "tvl_usd": "1224495.7988",
-     "volume_24h_usd": "1394472.0234",
-     "volume_to_tvl_24h": "1.1388"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2414",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "141.0791",
+     "tvl_usd": "1219986.1238",
+     "volume_24h_usd": "1617105.2685",
+     "volume_to_tvl_24h": "1.3255"
     },
     "pair": "HYPE-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.2006",
-     "net_daily_yield_pct_if_25pct_persists": "0.0502",
-     "net_daily_yield_pct_if_50pct_persists": "0.1003",
+     "net_daily_yield_pct_if_100pct_persists": "0.2013",
+     "net_daily_yield_pct_if_25pct_persists": "0.0503",
+     "net_daily_yield_pct_if_50pct_persists": "0.1007",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.1123",
+    "score": "0.1127",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.2006",
+     "net_daily_yield_pct": "0.2013",
      "risk_factor": "0.8500",
      "stability_factor": "0.6587"
     },
@@ -1999,14 +1999,14 @@
      "activity": false,
      "alignment": true,
      "coverage": false,
-     "longest_gap": false,
+     "longest_gap": true,
      "no_collection_failure": true,
      "volume_reconciliation": true
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "91.67",
+    "hourly_coverage_pct": "95.24",
     "label": "MEASURED",
-    "longest_gap_hours": 7,
+    "longest_gap_hours": 5,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "0.05"
    },
@@ -2039,12 +2039,12 @@
      "net_daily_yield_pct": "0.0000",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "0.0144",
+     "realized_daily_volatility_pct": "0.0135",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDG: freeze authority enabled (verified token)"
     ],
@@ -2054,24 +2054,24 @@
      "bin_step": 1,
      "dynamic_fee_pct": "0.0000",
      "fee_tvl_24h_pct": "0.0000",
-     "fees_24h_usd": "0.2866",
+     "fees_24h_usd": "0.1425",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "1.9470",
       "days_with_volume": 14,
-      "hourly_candles": 154,
+      "hourly_candles": 161,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "0.2727",
       "price_range_pct": "0.0200"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 227,
+     "pool_age_days": 228,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0102",
-     "tvl_usd": "1021428.3831",
-     "volume_24h_usd": "3183.9346",
-     "volume_to_tvl_24h": "0.0031"
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0051",
+     "tvl_usd": "1021395.0121",
+     "volume_24h_usd": "1582.9313",
+     "volume_to_tvl_24h": "0.0015"
     },
     "pair": "USDe-USDG",
     "scenarios": {
@@ -2103,9 +2103,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "97.02",
+    "hourly_coverage_pct": "98.21",
     "label": "MEASURED",
-    "longest_gap_hours": 3,
+    "longest_gap_hours": 2,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "16.51"
    },
@@ -2131,19 +2131,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0108",
+     "conservative_daily_fee_yield_pct": "0.0121",
      "cost_per_rebalance_usd": "4.0200",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0581",
-     "net_daily_yield_pct": "0.0108",
+     "net_daily_yield_pct": "0.0121",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "1.9304",
+     "realized_daily_volatility_pct": "1.7623",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "SPCX: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -2153,38 +2153,38 @@
      "base_fee_pct": "0.7500",
      "bin_step": 75,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0108",
-     "fees_24h_usd": "108.3803",
+     "fee_tvl_24h_pct": "0.0121",
+     "fees_24h_usd": "121.4063",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.9884",
       "days_with_volume": 14,
-      "hourly_candles": 164,
+      "hourly_candles": 166,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "584.4319",
-      "price_range_pct": "9.3807"
+      "price_range_pct": "8.5664"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 191,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0108",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "4.0104",
-     "tvl_usd": "1006008.7237",
-     "volume_24h_usd": "15717.5027",
-     "volume_to_tvl_24h": "0.0156"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0121",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "4.5033",
+     "tvl_usd": "1005942.1420",
+     "volume_24h_usd": "17645.2603",
+     "volume_to_tvl_24h": "0.0175"
     },
     "pair": "SPCX-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0108",
-     "net_daily_yield_pct_if_25pct_persists": "0.0027",
-     "net_daily_yield_pct_if_50pct_persists": "0.0054",
+     "net_daily_yield_pct_if_100pct_persists": "0.0121",
+     "net_daily_yield_pct_if_25pct_persists": "0.0030",
+     "net_daily_yield_pct_if_50pct_persists": "0.0060",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0038",
+    "score": "0.0042",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0108",
+     "net_daily_yield_pct": "0.0121",
      "risk_factor": "0.7000",
      "stability_factor": "0.5029"
     },
@@ -2231,27 +2231,27 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0461",
+     "conservative_daily_fee_yield_pct": "0.0476",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0565",
-     "net_daily_yield_pct": "0.0279",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0580",
+     "net_daily_yield_pct": "0.0295",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.1429",
-     "realized_daily_volatility_pct": "3.7862",
+     "realized_daily_volatility_pct": "3.7777",
      "rebalance_cost_per_day_pct": "0.0181",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [],
     "notes": [],
     "observed": {
      "base_fee_pct": "0.2000",
      "bin_step": 20,
-     "dynamic_fee_pct": "0.0032",
-     "fee_tvl_24h_pct": "0.0461",
-     "fees_24h_usd": "451.0950",
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0476",
+     "fees_24h_usd": "454.2374",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -2264,24 +2264,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 526,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0461",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "18.3030",
-     "tvl_usd": "979372.7248",
-     "volume_24h_usd": "247696.4932",
-     "volume_to_tvl_24h": "0.2529"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0476",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "18.9912",
+     "tvl_usd": "953286.2689",
+     "volume_24h_usd": "249017.6374",
+     "volume_to_tvl_24h": "0.2612"
     },
     "pair": "PUMP-SOL",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0279",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0066",
-     "net_daily_yield_pct_if_50pct_persists": "0.0049",
+     "net_daily_yield_pct_if_100pct_persists": "0.0295",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0062",
+     "net_daily_yield_pct_if_50pct_persists": "0.0057",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0192",
+    "score": "0.0203",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0279",
+     "net_daily_yield_pct": "0.0295",
      "risk_factor": "1.0000",
      "stability_factor": "0.6873"
     },
@@ -2328,11 +2328,11 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0052",
+     "conservative_daily_fee_yield_pct": "0.0056",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0052",
-     "net_daily_yield_pct": "-0.0493",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0056",
+     "net_daily_yield_pct": "-0.0489",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.4286",
      "realized_daily_volatility_pct": "4.6570",
@@ -2340,7 +2340,7 @@
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -2348,9 +2348,9 @@
     "observed": {
      "base_fee_pct": "0.2000",
      "bin_step": 20,
-     "dynamic_fee_pct": "0.0018",
-     "fee_tvl_24h_pct": "0.0063",
-     "fees_24h_usd": "58.1947",
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0070",
+     "fees_24h_usd": "60.0155",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -2363,24 +2363,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 524,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0063",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "2.3357",
-     "tvl_usd": "919939.7811",
-     "volume_24h_usd": "30957.8617",
-     "volume_to_tvl_24h": "0.0337"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0070",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "2.6023",
+     "tvl_usd": "852668.3039",
+     "volume_24h_usd": "31927.7749",
+     "volume_to_tvl_24h": "0.0374"
     },
     "pair": "PUMP-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0493",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0531",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0518",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0489",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0530",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0516",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0292",
+    "score": "-0.0290",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0493",
+     "net_daily_yield_pct": "-0.0489",
      "risk_factor": "0.8500",
      "stability_factor": "0.6979"
     },
@@ -2393,15 +2393,15 @@
     "checks": {
      "activity": true,
      "alignment": true,
-     "coverage": true,
+     "coverage": false,
      "longest_gap": true,
      "no_collection_failure": true,
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "100.00",
+    "hourly_coverage_pct": "98.21",
     "label": "MEASURED",
-    "longest_gap_hours": 0,
+    "longest_gap_hours": 3,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "8.35"
    },
@@ -2427,19 +2427,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0055",
+     "conservative_daily_fee_yield_pct": "0.0060",
      "cost_per_rebalance_usd": "2.7700",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0204",
-     "net_daily_yield_pct": "-0.0341",
+     "net_daily_yield_pct": "-0.0343",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.1429",
-     "realized_daily_volatility_pct": "4.3842",
-     "rebalance_cost_per_day_pct": "0.0396",
+     "range_exits_per_day": "0.1455",
+     "realized_daily_volatility_pct": "4.4319",
+     "rebalance_cost_per_day_pct": "0.0403",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "MU: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -2448,39 +2448,39 @@
     "observed": {
      "base_fee_pct": "0.5000",
      "bin_step": 50,
-     "dynamic_fee_pct": "0.0025",
-     "fee_tvl_24h_pct": "0.0055",
-     "fees_24h_usd": "45.0247",
+     "dynamic_fee_pct": "0.0002",
+     "fee_tvl_24h_pct": "0.0060",
+     "fees_24h_usd": "49.4919",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.9364",
       "days_with_volume": 13,
-      "hourly_candles": 169,
+      "hourly_candles": 166,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "167.6618",
       "price_range_pct": "15.5622"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 181,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0055",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "2.0212",
-     "tvl_usd": "821236.5512",
-     "volume_24h_usd": "9905.3200",
-     "volume_to_tvl_24h": "0.0121"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0060",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "2.2240",
+     "tvl_usd": "821240.3755",
+     "volume_24h_usd": "10907.8093",
+     "volume_to_tvl_24h": "0.0133"
     },
     "pair": "MU-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0341",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0382",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0368",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0343",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0388",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0373",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0123",
+    "score": "-0.0124",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0341",
+     "net_daily_yield_pct": "-0.0343",
      "risk_factor": "0.7000",
      "stability_factor": "0.5164"
     },
@@ -2527,19 +2527,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0113",
+     "conservative_daily_fee_yield_pct": "0.0083",
      "cost_per_rebalance_usd": "1.7700",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0258",
-     "net_daily_yield_pct": "-0.0392",
+     "net_daily_yield_pct": "-0.0423",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.2857",
-     "realized_daily_volatility_pct": "4.6641",
+     "realized_daily_volatility_pct": "4.6599",
      "rebalance_cost_per_day_pct": "0.0506",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "SLC: fewer than 1000 holders",
      "USDC: freeze authority enabled (verified token)"
@@ -2549,8 +2549,8 @@
      "base_fee_pct": "0.3000",
      "bin_step": 50,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0113",
-     "fees_24h_usd": "84.1700",
+     "fee_tvl_24h_pct": "0.0083",
+     "fees_24h_usd": "61.5457",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -2563,24 +2563,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 55,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0113",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "4.2267",
-     "tvl_usd": "742068.9040",
-     "volume_24h_usd": "34885.2661",
-     "volume_to_tvl_24h": "0.0470"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0083",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "3.0736",
+     "tvl_usd": "742009.1939",
+     "volume_24h_usd": "25574.3469",
+     "volume_to_tvl_24h": "0.0345"
     },
     "pair": "SLC-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0392",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0477",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0449",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0423",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0485",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0464",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0172",
+    "score": "-0.0185",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0392",
+     "net_daily_yield_pct": "-0.0423",
      "risk_factor": "0.7000",
      "stability_factor": "0.6248"
     },
@@ -2641,7 +2641,7 @@
     "exclusions": [
      "insufficient data to estimate net yield"
     ],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -2666,7 +2666,7 @@
      "pool_age_days": 340,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "690881.1383",
+     "tvl_usd": "690816.7584",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
@@ -2681,105 +2681,6 @@
     "score": null,
     "score_components": {},
     "status": "EXCLUDED"
-   }
-  },
-  {
-   "address": "GJA5EuRNESccQ86yTzBNKNz2JxMZhW6Z6xbmQyk7mLjQ",
-   "data_quality": {
-    "checks": {
-     "activity": false,
-     "alignment": true,
-     "coverage": false,
-     "longest_gap": true,
-     "no_collection_failure": true,
-     "volume_reconciliation": true
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "98.21",
-    "label": "MEASURED",
-    "longest_gap_hours": 1,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "0.00"
-   },
-   "pair": "SOL-USDC",
-   "scan": {
-    "address": "GJA5EuRNESccQ86yTzBNKNz2JxMZhW6Z6xbmQyk7mLjQ",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.0001",
-     "cost_per_rebalance_usd": "5.2700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0001",
-     "net_daily_yield_pct": "0.0001",
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "4.1421",
-     "rebalance_cost_per_day_pct": "0.0000",
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [
-     "USDC: freeze authority enabled (verified token)"
-    ],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "1.0000",
-     "bin_step": 250,
-     "dynamic_fee_pct": "0.0469",
-     "fee_tvl_24h_pct": "0.0001",
-     "fees_24h_usd": "0.5943",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": "0.7783",
-      "days_with_volume": 14,
-      "hourly_candles": 166,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "0.3886",
-      "price_range_pct": "13.1408"
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 982,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0001",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0316",
-     "tvl_usd": "686459.2766",
-     "volume_24h_usd": "63.7941",
-     "volume_to_tvl_24h": "0.0001"
-    },
-    "pair": "SOL-USDC",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0001",
-     "net_daily_yield_pct_if_25pct_persists": "0.0000",
-     "net_daily_yield_pct_if_50pct_persists": "0.0000",
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": "0.0000",
-    "score_components": {
-     "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0001",
-     "risk_factor": "0.8500",
-     "stability_factor": "0.5623"
-    },
-    "status": "RANKED"
    }
   },
   {
@@ -2834,7 +2735,7 @@
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "tKalshi: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -2845,7 +2746,7 @@
      "bin_step": 80,
      "dynamic_fee_pct": "0.0000",
      "fee_tvl_24h_pct": "0.0004",
-     "fees_24h_usd": "2.9006",
+     "fees_24h_usd": "2.7904",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -2857,12 +2758,12 @@
       "price_range_pct": "9.1606"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 221,
+     "pool_age_days": 222,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0004",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.1548",
-     "tvl_usd": "684357.0988",
-     "volume_24h_usd": "36267.6659",
-     "volume_to_tvl_24h": "0.0530"
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.1489",
+     "tvl_usd": "684327.5188",
+     "volume_24h_usd": "34888.5575",
+     "volume_to_tvl_24h": "0.0510"
     },
     "pair": "tKalshi-USDC",
     "scenarios": {
@@ -2878,6 +2779,105 @@
      "net_daily_yield_pct": "0.0004",
      "risk_factor": "0.7000",
      "stability_factor": "0.3111"
+    },
+    "status": "RANKED"
+   }
+  },
+  {
+   "address": "GJA5EuRNESccQ86yTzBNKNz2JxMZhW6Z6xbmQyk7mLjQ",
+   "data_quality": {
+    "checks": {
+     "activity": false,
+     "alignment": true,
+     "coverage": false,
+     "longest_gap": false,
+     "no_collection_failure": true,
+     "volume_reconciliation": true
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "93.45",
+    "label": "MEASURED",
+    "longest_gap_hours": 8,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "0.00"
+   },
+   "pair": "SOL-USDC",
+   "scan": {
+    "address": "GJA5EuRNESccQ86yTzBNKNz2JxMZhW6Z6xbmQyk7mLjQ",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.0001",
+     "cost_per_rebalance_usd": "5.2700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0001",
+     "net_daily_yield_pct": "0.0001",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.0000",
+     "realized_daily_volatility_pct": "4.5722",
+     "rebalance_cost_per_day_pct": "0.0000",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [
+     "USDC: freeze authority enabled (verified token)"
+    ],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "1.0000",
+     "bin_step": 250,
+     "dynamic_fee_pct": "0.0469",
+     "fee_tvl_24h_pct": "0.0001",
+     "fees_24h_usd": "0.8518",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "0.7783",
+      "days_with_volume": 14,
+      "hourly_candles": 158,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "0.3886",
+      "price_range_pct": "13.1408"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 982,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0001",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0455",
+     "tvl_usd": "682786.7729",
+     "volume_24h_usd": "91.7817",
+     "volume_to_tvl_24h": "0.0001"
+    },
+    "pair": "SOL-USDC",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.0001",
+     "net_daily_yield_pct_if_25pct_persists": "0.0000",
+     "net_daily_yield_pct_if_50pct_persists": "0.0000",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.0000",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.0001",
+     "risk_factor": "0.8500",
+     "stability_factor": "0.5623"
     },
     "status": "RANKED"
    }
@@ -2934,15 +2934,15 @@
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [],
     "notes": [],
     "observed": {
      "base_fee_pct": "0.0100",
      "bin_step": 1,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0015",
-     "fees_24h_usd": "9.0263",
+     "fee_tvl_24h_pct": "0.0018",
+     "fees_24h_usd": "10.7990",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -2955,18 +2955,18 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 1078,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0015",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.5380",
-     "tvl_usd": "614035.8927",
-     "volume_24h_usd": "99359.8787",
-     "volume_to_tvl_24h": "0.1618"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0018",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.6602",
+     "tvl_usd": "598960.7041",
+     "volume_24h_usd": "119056.2259",
+     "volume_to_tvl_24h": "0.1988"
     },
     "pair": "JitoSOL-SOL",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
      "net_daily_yield_pct_if_100pct_persists": "0.0015",
      "net_daily_yield_pct_if_25pct_persists": "0.0004",
-     "net_daily_yield_pct_if_50pct_persists": "0.0007",
+     "net_daily_yield_pct_if_50pct_persists": "0.0008",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
     "score": "0.0005",
@@ -3019,19 +3019,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.1568",
+     "conservative_daily_fee_yield_pct": "0.2011",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.4150",
-     "net_daily_yield_pct": "0.1205",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.4164",
+     "net_daily_yield_pct": "0.1648",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.2857",
-     "realized_daily_volatility_pct": "4.4165",
+     "realized_daily_volatility_pct": "4.3902",
      "rebalance_cost_per_day_pct": "0.0363",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "ANT: freeze authority enabled (verified token)",
      "SPCX: freeze authority enabled (verified token)"
@@ -3041,8 +3041,8 @@
      "base_fee_pct": "0.2000",
      "bin_step": 20,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.1568",
-     "fees_24h_usd": "921.4874",
+     "fee_tvl_24h_pct": "0.2011",
+     "fees_24h_usd": "1178.1919",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -3051,28 +3051,28 @@
       "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "2439.8776",
-      "price_range_pct": "26.8408"
+      "price_range_pct": "26.5876"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 20,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.1568",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "77.1284",
-     "tvl_usd": "587855.3708",
-     "volume_24h_usd": "509489.1120",
-     "volume_to_tvl_24h": "0.8667"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2011",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "108.1685",
+     "tvl_usd": "585953.9473",
+     "volume_24h_usd": "651468.5246",
+     "volume_to_tvl_24h": "1.1118"
     },
     "pair": "ANT-SPCX",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.1205",
-     "net_daily_yield_pct_if_25pct_persists": "0.0029",
-     "net_daily_yield_pct_if_50pct_persists": "0.0421",
+     "net_daily_yield_pct_if_100pct_persists": "0.1648",
+     "net_daily_yield_pct_if_25pct_persists": "0.0140",
+     "net_daily_yield_pct_if_50pct_persists": "0.0643",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0494",
+    "score": "0.0675",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.1205",
+     "net_daily_yield_pct": "0.1648",
      "risk_factor": "0.7000",
      "stability_factor": "0.5855"
     },
@@ -3119,19 +3119,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0048",
+     "conservative_daily_fee_yield_pct": "0.0049",
      "cost_per_rebalance_usd": "0.3200",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0058",
-     "net_daily_yield_pct": "0.0048",
+     "net_daily_yield_pct": "0.0049",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.1681",
+     "realized_daily_volatility_pct": "3.1678",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "tSpaceX: freeze authority enabled (verified token)",
      "tSpaceX: fewer than 1000 holders",
@@ -3141,9 +3141,9 @@
     "observed": {
      "base_fee_pct": "0.0100",
      "bin_step": 80,
-     "dynamic_fee_pct": "0.0320",
-     "fee_tvl_24h_pct": "0.0048",
-     "fees_24h_usd": "28.1797",
+     "dynamic_fee_pct": "0.0340",
+     "fee_tvl_24h_pct": "0.0049",
+     "fees_24h_usd": "28.7467",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -3156,24 +3156,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 313,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0048",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "1.7710",
-     "tvl_usd": "585880.2189",
-     "volume_24h_usd": "140603.5992",
-     "volume_to_tvl_24h": "0.2400"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0049",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "1.8071",
+     "tvl_usd": "585855.3284",
+     "volume_24h_usd": "141071.7410",
+     "volume_to_tvl_24h": "0.2408"
     },
     "pair": "tSpaceX-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0048",
+     "net_daily_yield_pct_if_100pct_persists": "0.0049",
      "net_daily_yield_pct_if_25pct_persists": "0.0012",
-     "net_daily_yield_pct_if_50pct_persists": "0.0024",
+     "net_daily_yield_pct_if_50pct_persists": "0.0025",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0017",
+    "score": "0.0018",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0048",
+     "net_daily_yield_pct": "0.0049",
      "risk_factor": "0.5500",
      "stability_factor": "0.6542"
     },
@@ -3232,7 +3232,7 @@
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "tOpenAI: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -3243,7 +3243,7 @@
      "bin_step": 80,
      "dynamic_fee_pct": "0.0000",
      "fee_tvl_24h_pct": "0.0004",
-     "fees_24h_usd": "2.1683",
+     "fees_24h_usd": "2.2255",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -3257,10 +3257,10 @@
      "label": "API_OBSERVED",
      "pool_age_days": 178,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0004",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.1505",
-     "tvl_usd": "526345.0070",
-     "volume_24h_usd": "27037.3284",
-     "volume_to_tvl_24h": "0.0514"
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.1545",
+     "tvl_usd": "526328.2244",
+     "volume_24h_usd": "27754.2974",
+     "volume_to_tvl_24h": "0.0527"
     },
     "pair": "tOpenAI-USDC",
     "scenarios": {
@@ -3292,9 +3292,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "98.81",
+    "hourly_coverage_pct": "97.62",
     "label": "MEASURED",
-    "longest_gap_hours": 2,
+    "longest_gap_hours": 3,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "13.97"
    },
@@ -3320,19 +3320,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0085",
+     "conservative_daily_fee_yield_pct": "0.0098",
      "cost_per_rebalance_usd": "2.7700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.3394",
-     "net_daily_yield_pct": "-0.0715",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.3393",
+     "net_daily_yield_pct": "-0.0713",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.2892",
-     "realized_daily_volatility_pct": "5.2250",
-     "rebalance_cost_per_day_pct": "0.0801",
+     "range_exits_per_day": "0.2927",
+     "realized_daily_volatility_pct": "5.2540",
+     "rebalance_cost_per_day_pct": "0.0811",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "ANT: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -3342,137 +3342,40 @@
      "base_fee_pct": "0.5000",
      "bin_step": 50,
      "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0085",
-     "fees_24h_usd": "42.8804",
+     "fee_tvl_24h_pct": "0.0098",
+     "fees_24h_usd": "49.1536",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "0.8129",
       "days_with_volume": 14,
-      "hourly_candles": 167,
+      "hourly_candles": 165,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "1702.4035",
       "price_range_pct": "34.8850"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 17,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0085",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "3.1689",
-     "tvl_usd": "501660.7671",
-     "volume_24h_usd": "9458.9451",
-     "volume_to_tvl_24h": "0.0189"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0098",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "3.6401",
+     "tvl_usd": "501762.2684",
+     "volume_24h_usd": "10856.8444",
+     "volume_to_tvl_24h": "0.0216"
     },
     "pair": "ANT-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0715",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0780",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0758",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0713",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0786",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0762",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0276",
+    "score": "-0.0275",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0715",
+     "net_daily_yield_pct": "-0.0713",
      "risk_factor": "0.7000",
      "stability_factor": "0.5516"
-    },
-    "status": "RANKED"
-   }
-  },
-  {
-   "address": "CopraAQegh7HohkLgYayjoRENXsf66eYaDtwFpbr8zRZ",
-   "data_quality": {
-    "checks": {
-     "activity": false,
-     "alignment": true,
-     "coverage": false,
-     "longest_gap": true,
-     "no_collection_failure": true,
-     "volume_reconciliation": true
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "95.24",
-    "label": "MEASURED",
-    "longest_gap_hours": 6,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "0.00"
-   },
-   "pair": "PAIN-SOL",
-   "scan": {
-    "address": "CopraAQegh7HohkLgYayjoRENXsf66eYaDtwFpbr8zRZ",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.0000",
-     "cost_per_rebalance_usd": "5.2700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0000",
-     "net_daily_yield_pct": "0.0000",
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "0.0000",
-     "rebalance_cost_per_day_pct": "0.0000",
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "1.0000",
-     "bin_step": 100,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0001",
-     "fees_24h_usd": "0.3444",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": "2.0836",
-      "days_with_volume": 14,
-      "hourly_candles": 160,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "0.1174",
-      "price_range_pct": "0.0000"
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 669,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0001",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0255",
-     "tvl_usd": "491999.6567",
-     "volume_24h_usd": "38.2617",
-     "volume_to_tvl_24h": "0.0001"
-    },
-    "pair": "PAIN-SOL",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0000",
-     "net_daily_yield_pct_if_25pct_persists": "0.0000",
-     "net_daily_yield_pct_if_50pct_persists": "0.0000",
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": "0.0000",
-    "score_components": {
-     "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0000",
-     "risk_factor": "1.0000",
-     "stability_factor": "0.3243"
     },
     "status": "RANKED"
    }
@@ -3517,19 +3420,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0197",
+     "conservative_daily_fee_yield_pct": "0.0205",
      "cost_per_rebalance_usd": "2.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0379",
-     "net_daily_yield_pct": "-0.0452",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0383",
+     "net_daily_yield_pct": "-0.0443",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.2857",
-     "realized_daily_volatility_pct": "6.7187",
+     "realized_daily_volatility_pct": "6.5551",
      "rebalance_cost_per_day_pct": "0.0649",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -3537,9 +3440,9 @@
     "observed": {
      "base_fee_pct": "0.4000",
      "bin_step": 50,
-     "dynamic_fee_pct": "0.0025",
-     "fee_tvl_24h_pct": "0.0197",
-     "fees_24h_usd": "96.7375",
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0205",
+     "fees_24h_usd": "100.1997",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -3551,27 +3454,124 @@
       "price_range_pct": "19.0727"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 406,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0197",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "7.4402",
-     "tvl_usd": "491969.9122",
-     "volume_24h_usd": "26414.4481",
-     "volume_to_tvl_24h": "0.0537"
+     "pool_age_days": 407,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0205",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "7.7854",
+     "tvl_usd": "487773.0646",
+     "volume_24h_usd": "27393.8880",
+     "volume_to_tvl_24h": "0.0562"
     },
     "pair": "ORE-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0452",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0599",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0550",
+     "net_daily_yield_pct_if_100pct_persists": "-0.0443",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0597",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0546",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0241",
+    "score": "-0.0236",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0452",
+     "net_daily_yield_pct": "-0.0443",
      "risk_factor": "0.8500",
      "stability_factor": "0.6262"
+    },
+    "status": "RANKED"
+   }
+  },
+  {
+   "address": "CopraAQegh7HohkLgYayjoRENXsf66eYaDtwFpbr8zRZ",
+   "data_quality": {
+    "checks": {
+     "activity": false,
+     "alignment": true,
+     "coverage": false,
+     "longest_gap": false,
+     "no_collection_failure": true,
+     "volume_reconciliation": true
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "72.62",
+    "label": "MEASURED",
+    "longest_gap_hours": 24,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "0.00"
+   },
+   "pair": "PAIN-SOL",
+   "scan": {
+    "address": "CopraAQegh7HohkLgYayjoRENXsf66eYaDtwFpbr8zRZ",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.0000",
+     "cost_per_rebalance_usd": "5.2700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0000",
+     "net_daily_yield_pct": "0.0000",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.0000",
+     "realized_daily_volatility_pct": "0.0000",
+     "rebalance_cost_per_day_pct": "0.0000",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "1.0000",
+     "bin_step": 100,
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0001",
+     "fees_24h_usd": "0.3444",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "2.0836",
+      "days_with_volume": 14,
+      "hourly_candles": 122,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "0.1174",
+      "price_range_pct": "0.0000"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 669,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0001",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0261",
+     "tvl_usd": "480776.8539",
+     "volume_24h_usd": "38.2617",
+     "volume_to_tvl_24h": "0.0001"
+    },
+    "pair": "PAIN-SOL",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.0000",
+     "net_daily_yield_pct_if_25pct_persists": "0.0000",
+     "net_daily_yield_pct_if_50pct_persists": "0.0000",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.0000",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.0000",
+     "risk_factor": "1.0000",
+     "stability_factor": "0.3243"
     },
     "status": "RANKED"
    }
@@ -3630,7 +3630,7 @@
     "exclusions": [
      "insufficient data to estimate net yield"
     ],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [],
     "notes": [],
     "observed": {
@@ -3653,7 +3653,7 @@
      "pool_age_days": 314,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "474079.8670",
+     "tvl_usd": "457517.4442",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
@@ -3671,103 +3671,6 @@
    }
   },
   {
-   "address": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
-   "data_quality": {
-    "checks": {
-     "activity": true,
-     "alignment": true,
-     "coverage": true,
-     "longest_gap": true,
-     "no_collection_failure": true,
-     "volume_reconciliation": false
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "100.00",
-    "label": "MEASURED",
-    "longest_gap_hours": 0,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "29.65"
-   },
-   "pair": "PUMP-SOL",
-   "scan": {
-    "address": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.0562",
-     "cost_per_rebalance_usd": "0.7700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0580",
-     "net_daily_yield_pct": "0.0452",
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.1429",
-     "realized_daily_volatility_pct": "3.7976",
-     "rebalance_cost_per_day_pct": "0.0110",
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "0.1000",
-     "bin_step": 10,
-     "dynamic_fee_pct": "0.0004",
-     "fee_tvl_24h_pct": "0.0562",
-     "fees_24h_usd": "258.7259",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": "0.4584",
-      "days_with_volume": 14,
-      "hourly_candles": 169,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "267.2204",
-      "price_range_pct": "21.0344"
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 526,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0562",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "22.7469",
-     "tvl_usd": "460630.8746",
-     "volume_24h_usd": "282523.5007",
-     "volume_to_tvl_24h": "0.6133"
-    },
-    "pair": "PUMP-SOL",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0452",
-     "net_daily_yield_pct_if_25pct_persists": "0.0030",
-     "net_daily_yield_pct_if_50pct_persists": "0.0171",
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": "0.0310",
-    "score_components": {
-     "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0452",
-     "risk_factor": "1.0000",
-     "stability_factor": "0.6857"
-    },
-    "status": "RANKED"
-   }
-  },
-  {
    "address": "2gdjgchz31VdaAxmERiAbTAJbzAtGBei7LAwAMV45P1M",
    "data_quality": {
     "checks": {
@@ -3779,9 +3682,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "98.81",
+    "hourly_coverage_pct": "93.45",
     "label": "MEASURED",
-    "longest_gap_hours": 1,
+    "longest_gap_hours": 6,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "59.66"
    },
@@ -3814,12 +3717,12 @@
      "net_daily_yield_pct": "0.0000",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "0.1321",
+     "realized_daily_volatility_pct": "0.1363",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "cbBTC: freeze authority enabled (verified token)",
      "LBTC: freeze authority enabled (verified token)",
@@ -3831,13 +3734,13 @@
      "bin_step": 1,
      "dynamic_fee_pct": "0.0000",
      "fee_tvl_24h_pct": "0.0000",
-     "fees_24h_usd": "0.0941",
+     "fees_24h_usd": "0.0904",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "1.6089",
       "days_with_volume": 14,
-      "hourly_candles": 167,
+      "hourly_candles": 157,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "0.8807",
       "price_range_pct": "0.3406"
@@ -3845,9 +3748,9 @@
      "label": "API_OBSERVED",
      "pool_age_days": 482,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0075",
-     "tvl_usd": "458112.8281",
-     "volume_24h_usd": "1014.0645",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0073",
+     "tvl_usd": "450600.2932",
+     "volume_24h_usd": "982.9775",
      "volume_to_tvl_24h": "0.0022"
     },
     "pair": "cbBTC-LBTC",
@@ -3869,103 +3772,6 @@
    }
   },
   {
-   "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-   "data_quality": {
-    "checks": {
-     "activity": true,
-     "alignment": true,
-     "coverage": true,
-     "longest_gap": true,
-     "no_collection_failure": true,
-     "volume_reconciliation": false
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "100.00",
-    "label": "MEASURED",
-    "longest_gap_hours": 0,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "29.70"
-   },
-   "pair": "STONK-SOL",
-   "scan": {
-    "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.2860",
-     "cost_per_rebalance_usd": "1.2700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.4114",
-     "net_daily_yield_pct": "0.2134",
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.5714",
-     "realized_daily_volatility_pct": "6.9158",
-     "rebalance_cost_per_day_pct": "0.0726",
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "0.2000",
-     "bin_step": 20,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.2860",
-     "fees_24h_usd": "1305.9274",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": "0.4028",
-      "days_with_volume": 14,
-      "hourly_candles": 169,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "1878.6957",
-      "price_range_pct": "37.9441"
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 130,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2860",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "183.6103",
-     "tvl_usd": "456608.8434",
-     "volume_24h_usd": "705079.8100",
-     "volume_to_tvl_24h": "1.5442"
-    },
-    "pair": "STONK-SOL",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.2134",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0011",
-     "net_daily_yield_pct_if_50pct_persists": "0.0704",
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": "0.1521",
-    "score_components": {
-     "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.2134",
-     "risk_factor": "1.0000",
-     "stability_factor": "0.7129"
-    },
-    "status": "RANKED"
-   }
-  },
-  {
    "address": "GMAV6P35r8mrUdiE8jJBjK6QzAMKQeTAuN1dbMAGsAZX",
    "data_quality": {
     "checks": {
@@ -3977,9 +3783,9 @@
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "98.81",
+    "hourly_coverage_pct": "95.24",
     "label": "MEASURED",
-    "longest_gap_hours": 1,
+    "longest_gap_hours": 6,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "4.08"
    },
@@ -4012,12 +3818,12 @@
      "net_daily_yield_pct": "0.0143",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "1.5624",
+     "realized_daily_volatility_pct": "1.5916",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "QQQ: freeze authority enabled (verified token)",
      "QQQ: fewer than 1000 holders",
@@ -4035,7 +3841,7 @@
       "daily_buckets": 15,
       "daily_fee_variation": "0.9521",
       "days_with_volume": 13,
-      "hourly_candles": 167,
+      "hourly_candles": 160,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "102.2549",
       "price_range_pct": "9.3685"
@@ -4043,8 +3849,8 @@
      "label": "API_OBSERVED",
      "pool_age_days": 40,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0143",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "5.3616",
-     "tvl_usd": "450706.5114",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "5.3633",
+     "tvl_usd": "450563.6013",
      "volume_24h_usd": "28531.5250",
      "volume_to_tvl_24h": "0.0633"
     },
@@ -4120,7 +3926,7 @@
     "exclusions": [
      "insufficient data to estimate net yield"
     ],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -4142,10 +3948,10 @@
       "price_range_pct": null
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 980,
+     "pool_age_days": 981,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "448621.7563",
+     "tvl_usd": "448616.6640",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
@@ -4160,6 +3966,200 @@
     "score": null,
     "score_components": {},
     "status": "EXCLUDED"
+   }
+  },
+  {
+   "address": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
+   "data_quality": {
+    "checks": {
+     "activity": true,
+     "alignment": true,
+     "coverage": true,
+     "longest_gap": true,
+     "no_collection_failure": true,
+     "volume_reconciliation": false
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "100.00",
+    "label": "MEASURED",
+    "longest_gap_hours": 0,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "29.65"
+   },
+   "pair": "PUMP-SOL",
+   "scan": {
+    "address": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.0597",
+     "cost_per_rebalance_usd": "0.7700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0597",
+     "net_daily_yield_pct": "0.0487",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.1429",
+     "realized_daily_volatility_pct": "3.7921",
+     "rebalance_cost_per_day_pct": "0.0110",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "0.1000",
+     "bin_step": 10,
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0628",
+     "fees_24h_usd": "281.0483",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "0.4584",
+      "days_with_volume": 14,
+      "hourly_candles": 169,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "267.2204",
+      "price_range_pct": "21.0344"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 526,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0628",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "25.7525",
+     "tvl_usd": "447534.8927",
+     "volume_24h_usd": "305853.6342",
+     "volume_to_tvl_24h": "0.6834"
+    },
+    "pair": "PUMP-SOL",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.0487",
+     "net_daily_yield_pct_if_25pct_persists": "0.0039",
+     "net_daily_yield_pct_if_50pct_persists": "0.0189",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.0334",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.0487",
+     "risk_factor": "1.0000",
+     "stability_factor": "0.6857"
+    },
+    "status": "RANKED"
+   }
+  },
+  {
+   "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+   "data_quality": {
+    "checks": {
+     "activity": true,
+     "alignment": true,
+     "coverage": true,
+     "longest_gap": true,
+     "no_collection_failure": true,
+     "volume_reconciliation": false
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "100.00",
+    "label": "MEASURED",
+    "longest_gap_hours": 0,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "29.70"
+   },
+   "pair": "STONK-SOL",
+   "scan": {
+    "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.2407",
+     "cost_per_rebalance_usd": "1.2700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.4273",
+     "net_daily_yield_pct": "0.1681",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.5714",
+     "realized_daily_volatility_pct": "6.8341",
+     "rebalance_cost_per_day_pct": "0.0726",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "0.2000",
+     "bin_step": 20,
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.2407",
+     "fees_24h_usd": "1058.4081",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "0.4028",
+      "days_with_volume": 14,
+      "hourly_candles": 169,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "1878.6957",
+      "price_range_pct": "37.9441"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 131,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.2407",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "140.5039",
+     "tvl_usd": "439687.2724",
+     "volume_24h_usd": "575422.1286",
+     "volume_to_tvl_24h": "1.3087"
+    },
+    "pair": "STONK-SOL",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.1681",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0124",
+     "net_daily_yield_pct_if_50pct_persists": "0.0478",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.1199",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.1681",
+     "risk_factor": "1.0000",
+     "stability_factor": "0.7129"
+    },
+    "status": "RANKED"
    }
   },
   {
@@ -4216,7 +4216,7 @@
     "exclusions": [
      "insufficient data to estimate net yield"
     ],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -4241,7 +4241,7 @@
      "pool_age_days": 90,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "435702.6297",
+     "tvl_usd": "435683.7438",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
@@ -4298,27 +4298,27 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0806",
+     "conservative_daily_fee_yield_pct": "0.0838",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0993",
-     "net_daily_yield_pct": "0.0806",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.1019",
+     "net_daily_yield_pct": "0.0838",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.0000",
-     "realized_daily_volatility_pct": "3.7638",
+     "realized_daily_volatility_pct": "3.7423",
      "rebalance_cost_per_day_pct": "0.0000",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [],
     "notes": [],
     "observed": {
      "base_fee_pct": "0.2000",
      "bin_step": 20,
-     "dynamic_fee_pct": "0.0008",
-     "fee_tvl_24h_pct": "0.0806",
-     "fees_24h_usd": "334.2812",
+     "dynamic_fee_pct": "0.0072",
+     "fee_tvl_24h_pct": "0.0838",
+     "fees_24h_usd": "338.5730",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -4331,24 +4331,24 @@
      },
      "label": "API_OBSERVED",
      "pool_age_days": 425,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0806",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "34.1824",
-     "tvl_usd": "414799.2044",
-     "volume_24h_usd": "184457.8588",
-     "volume_to_tvl_24h": "0.4447"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0838",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "35.7501",
+     "tvl_usd": "404152.8797",
+     "volume_24h_usd": "186971.1078",
+     "volume_to_tvl_24h": "0.4626"
     },
     "pair": "MET-SOL",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0806",
-     "net_daily_yield_pct_if_25pct_persists": "0.0201",
-     "net_daily_yield_pct_if_50pct_persists": "0.0403",
+     "net_daily_yield_pct_if_100pct_persists": "0.0838",
+     "net_daily_yield_pct_if_25pct_persists": "0.0209",
+     "net_daily_yield_pct_if_50pct_persists": "0.0419",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0512",
+    "score": "0.0532",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0806",
+     "net_daily_yield_pct": "0.0838",
      "risk_factor": "1.0000",
      "stability_factor": "0.6353"
     },
@@ -4361,15 +4361,15 @@
     "checks": {
      "activity": true,
      "alignment": true,
-     "coverage": false,
+     "coverage": true,
      "longest_gap": true,
      "no_collection_failure": true,
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "98.81",
+    "hourly_coverage_pct": "100.00",
     "label": "MEASURED",
-    "longest_gap_hours": 1,
+    "longest_gap_hours": 0,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "9.17"
    },
@@ -4395,19 +4395,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0258",
+     "conservative_daily_fee_yield_pct": "0.0595",
      "cost_per_rebalance_usd": "4.0200",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0760",
-     "net_daily_yield_pct": "-0.0323",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0752",
+     "net_daily_yield_pct": "0.0021",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.1446",
-     "realized_daily_volatility_pct": "2.9817",
-     "rebalance_cost_per_day_pct": "0.0581",
+     "range_exits_per_day": "0.1429",
+     "realized_daily_volatility_pct": "3.0307",
+     "rebalance_cost_per_day_pct": "0.0574",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "NVDA: freeze authority enabled (verified token)",
      "USDC: freeze authority enabled (verified token)"
@@ -4416,41 +4416,138 @@
     "observed": {
      "base_fee_pct": "0.7500",
      "bin_step": 75,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0258",
-     "fees_24h_usd": "102.2647",
+     "dynamic_fee_pct": "0.0042",
+     "fee_tvl_24h_pct": "0.0595",
+     "fees_24h_usd": "238.6640",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "1.0886",
       "days_with_volume": 13,
-      "hourly_candles": 167,
+      "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "301.6104",
-      "price_range_pct": "20.5387"
+      "price_range_pct": "23.2712"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 38,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0258",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "9.8639",
-     "tvl_usd": "396734.3673",
-     "volume_24h_usd": "14972.2747",
-     "volume_to_tvl_24h": "0.0377"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0595",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "24.2646",
+     "tvl_usd": "400871.0014",
+     "volume_24h_usd": "34995.5656",
+     "volume_to_tvl_24h": "0.0873"
     },
     "pair": "NVDA-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.0323",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0517",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0452",
+     "net_daily_yield_pct_if_100pct_persists": "0.0021",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0425",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0277",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0108",
+    "score": "0.0007",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.0323",
+     "net_daily_yield_pct": "0.0021",
      "risk_factor": "0.7000",
      "stability_factor": "0.4788"
+    },
+    "status": "RANKED"
+   }
+  },
+  {
+   "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+   "data_quality": {
+    "checks": {
+     "activity": true,
+     "alignment": true,
+     "coverage": true,
+     "longest_gap": true,
+     "no_collection_failure": true,
+     "volume_reconciliation": false
+    },
+    "days_compared": 6,
+    "hourly_coverage_pct": "100.00",
+    "label": "MEASURED",
+    "longest_gap_hours": 0,
+    "window_days": 7,
+    "worst_day_volume_mismatch_pct": "43.46"
+   },
+   "pair": "SOL-HYPE",
+   "scan": {
+    "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+    "estimates": {
+     "assumptions": {
+      "history_days": "14",
+      "low_holders": "1000",
+      "max_volume_tvl_ratio": "100",
+      "min_age_days": "14",
+      "min_coverage": "0.7",
+      "min_tvl_usd": "50000",
+      "range_halfwidth_pct": "10",
+      "rebalance_slippage_bps": "5",
+      "reference_position_usd": "1000",
+      "tx_cost_usd": "0.01",
+      "txs_per_rebalance": "2"
+     },
+     "caveats": [
+      "past fees are divided by the CURRENT TVL (no TVL history exists)",
+      "range exits use hourly closes and under-count intra-hour excursions",
+      "impermanent loss is not included in this yield; see the paper LP engine"
+     ],
+     "conservative_daily_fee_yield_pct": "0.3147",
+     "cost_per_rebalance_usd": "0.4700",
+     "label": "ESTIMATED",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.3147",
+     "net_daily_yield_pct": "0.3012",
+     "range_exit_halfwidth_pct": "10",
+     "range_exits_per_day": "0.2857",
+     "realized_daily_volatility_pct": "3.6839",
+     "rebalance_cost_per_day_pct": "0.0134",
+     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
+    },
+    "exclusions": [],
+    "fetched_at": "2026-12-21T12:21:45Z",
+    "flags": [],
+    "notes": [],
+    "observed": {
+     "base_fee_pct": "0.0400",
+     "bin_step": 4,
+     "dynamic_fee_pct": "0.0001",
+     "fee_tvl_24h_pct": "0.3540",
+     "fees_24h_usd": "1406.5666",
+     "history": {
+      "coverage": "1.0000",
+      "daily_buckets": 15,
+      "daily_fee_variation": "0.4283",
+      "days_with_volume": 14,
+      "hourly_candles": 169,
+      "label": "API_HISTORICAL",
+      "median_daily_fees_usd": "1250.3449",
+      "price_range_pct": "15.9015"
+     },
+     "label": "API_OBSERVED",
+     "pool_age_days": 420,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.3540",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "263.1664",
+     "tvl_usd": "397374.5439",
+     "volume_24h_usd": "3472152.9666",
+     "volume_to_tvl_24h": "8.7377"
+    },
+    "pair": "SOL-HYPE",
+    "scenarios": {
+     "label": "SCENARIO_NOT_FORECAST",
+     "net_daily_yield_pct_if_100pct_persists": "0.3012",
+     "net_daily_yield_pct_if_25pct_persists": "0.0652",
+     "net_daily_yield_pct_if_50pct_persists": "0.1439",
+     "note": "arithmetic on the conservative observed yield; future yield may be zero"
+    },
+    "score": "0.2109",
+    "score_components": {
+     "coverage_factor": "1.0000",
+     "net_daily_yield_pct": "0.3012",
+     "risk_factor": "1.0000",
+     "stability_factor": "0.7001"
     },
     "status": "RANKED"
    }
@@ -4509,7 +4606,7 @@
     "exclusions": [
      "insufficient data to estimate net yield"
     ],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "NOMU: fewer than 1000 holders",
      "USDC: freeze authority enabled (verified token)"
@@ -4532,10 +4629,10 @@
       "price_range_pct": null
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 418,
+     "pool_age_days": 419,
      "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
      "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "395529.4157",
+     "tvl_usd": "395501.5033",
      "volume_24h_usd": "0.0000",
      "volume_to_tvl_24h": "0.0000"
     },
@@ -4558,15 +4655,15 @@
     "checks": {
      "activity": true,
      "alignment": true,
-     "coverage": true,
+     "coverage": false,
      "longest_gap": true,
      "no_collection_failure": true,
      "volume_reconciliation": false
     },
     "days_compared": 6,
-    "hourly_coverage_pct": "99.40",
+    "hourly_coverage_pct": "94.64",
     "label": "MEASURED",
-    "longest_gap_hours": 1,
+    "longest_gap_hours": 5,
     "window_days": 7,
     "worst_day_volume_mismatch_pct": "11.87"
    },
@@ -4592,19 +4689,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0078",
+     "conservative_daily_fee_yield_pct": "0.0079",
      "cost_per_rebalance_usd": "5.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0078",
-     "net_daily_yield_pct": "-0.2194",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0079",
+     "net_daily_yield_pct": "-0.2307",
      "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": "0.4311",
-     "realized_daily_volatility_pct": "4.6247",
-     "rebalance_cost_per_day_pct": "0.2272",
+     "range_exits_per_day": "0.4528",
+     "realized_daily_volatility_pct": "4.8226",
+     "rebalance_cost_per_day_pct": "0.2386",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -4612,39 +4709,39 @@
     "observed": {
      "base_fee_pct": "1.0000",
      "bin_step": 100,
-     "dynamic_fee_pct": "0.0169",
-     "fee_tvl_24h_pct": "0.0138",
-     "fees_24h_usd": "52.7124",
+     "dynamic_fee_pct": "0.0075",
+     "fee_tvl_24h_pct": "0.0122",
+     "fees_24h_usd": "46.2513",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
       "daily_fee_variation": "1.0456",
       "days_with_volume": 14,
-      "hourly_candles": 168,
+      "hourly_candles": 160,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "29.9066",
       "price_range_pct": "20.8109"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 476,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0138",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "5.1574",
-     "tvl_usd": "382573.0035",
-     "volume_24h_usd": "5815.3215",
-     "volume_to_tvl_24h": "0.0152"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0122",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "4.5552",
+     "tvl_usd": "378958.4924",
+     "volume_24h_usd": "5115.7056",
+     "volume_to_tvl_24h": "0.0135"
     },
     "pair": "CARDS-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.2194",
-     "net_daily_yield_pct_if_25pct_persists": "-0.2253",
-     "net_daily_yield_pct_if_50pct_persists": "-0.2233",
+     "net_daily_yield_pct_if_100pct_persists": "-0.2307",
+     "net_daily_yield_pct_if_25pct_persists": "-0.2367",
+     "net_daily_yield_pct_if_50pct_persists": "-0.2347",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "-0.0912",
+    "score": "-0.0959",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.2194",
+     "net_daily_yield_pct": "-0.2307",
      "risk_factor": "0.8500",
      "stability_factor": "0.4888"
     },
@@ -4691,19 +4788,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0334",
+     "conservative_daily_fee_yield_pct": "0.0340",
      "cost_per_rebalance_usd": "1.2700",
      "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0347",
-     "net_daily_yield_pct": "0.0152",
+     "median_daily_fee_tvl_at_current_tvl_pct": "0.0349",
+     "net_daily_yield_pct": "0.0159",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.1429",
-     "realized_daily_volatility_pct": "3.7296",
+     "realized_daily_volatility_pct": "3.5987",
      "rebalance_cost_per_day_pct": "0.0181",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -4711,9 +4808,9 @@
     "observed": {
      "base_fee_pct": "0.2000",
      "bin_step": 20,
-     "dynamic_fee_pct": "0.0001",
-     "fee_tvl_24h_pct": "0.0334",
-     "fees_24h_usd": "121.6571",
+     "dynamic_fee_pct": "0.0000",
+     "fee_tvl_24h_pct": "0.0340",
+     "fees_24h_usd": "123.2745",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -4722,28 +4819,28 @@
       "hourly_candles": 169,
       "label": "API_HISTORICAL",
       "median_daily_fees_usd": "126.4534",
-      "price_range_pct": "22.6048"
+      "price_range_pct": "18.9849"
      },
      "label": "API_OBSERVED",
      "pool_age_days": 885,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0334",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "12.9484",
-     "tvl_usd": "364627.5063",
-     "volume_24h_usd": "64993.5254",
-     "volume_to_tvl_24h": "0.1782"
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0340",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "13.2291",
+     "tvl_usd": "362092.9049",
+     "volume_24h_usd": "65884.0038",
+     "volume_to_tvl_24h": "0.1820"
     },
     "pair": "USDC-SANC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "0.0152",
-     "net_daily_yield_pct_if_25pct_persists": "-0.0098",
-     "net_daily_yield_pct_if_50pct_persists": "-0.0015",
+     "net_daily_yield_pct_if_100pct_persists": "0.0159",
+     "net_daily_yield_pct_if_25pct_persists": "-0.0096",
+     "net_daily_yield_pct_if_50pct_persists": "-0.0011",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
     },
-    "score": "0.0069",
+    "score": "0.0072",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "0.0152",
+     "net_daily_yield_pct": "0.0159",
      "risk_factor": "0.8500",
      "stability_factor": "0.5348"
     },
@@ -4790,19 +4887,19 @@
       "range exits use hourly closes and under-count intra-hour excursions",
       "impermanent loss is not included in this yield; see the paper LP engine"
      ],
-     "conservative_daily_fee_yield_pct": "0.0033",
+     "conservative_daily_fee_yield_pct": "0.0034",
      "cost_per_rebalance_usd": "1.7700",
      "label": "ESTIMATED",
      "median_daily_fee_tvl_at_current_tvl_pct": "0.0058",
-     "net_daily_yield_pct": "-0.1484",
+     "net_daily_yield_pct": "-0.1483",
      "range_exit_halfwidth_pct": "10",
      "range_exits_per_day": "0.8571",
-     "realized_daily_volatility_pct": "8.9684",
+     "realized_daily_volatility_pct": "8.9843",
      "rebalance_cost_per_day_pct": "0.1517",
      "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
     },
     "exclusions": [],
-    "fetched_at": "2026-12-21T06:25:42Z",
+    "fetched_at": "2026-12-21T12:21:45Z",
     "flags": [
      "USDC: freeze authority enabled (verified token)"
     ],
@@ -4810,9 +4907,9 @@
     "observed": {
      "base_fee_pct": "0.3000",
      "bin_step": 100,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0033",
-     "fees_24h_usd": "11.9381",
+     "dynamic_fee_pct": "0.0169",
+     "fee_tvl_24h_pct": "0.0034",
+     "fees_24h_usd": "12.1061",
      "history": {
       "coverage": "1.0000",
       "daily_buckets": 15,
@@ -4824,17 +4921,17 @@
       "price_range_pct": "66.1078"
      },
      "label": "API_OBSERVED",
-     "pool_age_days": 181,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0033",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "1.2284",
-     "tvl_usd": "356883.4885",
-     "volume_24h_usd": "4092.1183",
-     "volume_to_tvl_24h": "0.0115"
+     "pool_age_days": 182,
+     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0034",
+     "provider_apy_pct_NOT_USED_FOR_RANKING": "1.2471",
+     "tvl_usd": "356517.1307",
+     "volume_24h_usd": "4145.6800",
+     "volume_to_tvl_24h": "0.0116"
     },
     "pair": "ARX-USDC",
     "scenarios": {
      "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": "-0.1484",
+     "net_daily_yield_pct_if_100pct_persists": "-0.1483",
      "net_daily_yield_pct_if_25pct_persists": "-0.1509",
      "net_daily_yield_pct_if_50pct_persists": "-0.1500",
      "note": "arithmetic on the conservative observed yield; future yield may be zero"
@@ -4842,111 +4939,15 @@
     "score": "-0.0556",
     "score_components": {
      "coverage_factor": "1.0000",
-     "net_daily_yield_pct": "-0.1484",
+     "net_daily_yield_pct": "-0.1483",
      "risk_factor": "0.8500",
      "stability_factor": "0.4411"
     },
     "status": "RANKED"
    }
-  },
-  {
-   "address": "9fyhWKrXTixMREs5fJWhkEwHysmPdKipG6uqhr2d7r7p",
-   "data_quality": {
-    "checks": {
-     "activity": false,
-     "alignment": true,
-     "coverage": false,
-     "longest_gap": false,
-     "no_collection_failure": true,
-     "volume_reconciliation": true
-    },
-    "days_compared": 6,
-    "hourly_coverage_pct": "0.00",
-    "label": "MEASURED",
-    "longest_gap_hours": 168,
-    "window_days": 7,
-    "worst_day_volume_mismatch_pct": "0.00"
-   },
-   "pair": "INF-USDC",
-   "scan": {
-    "address": "9fyhWKrXTixMREs5fJWhkEwHysmPdKipG6uqhr2d7r7p",
-    "estimates": {
-     "assumptions": {
-      "history_days": "14",
-      "low_holders": "1000",
-      "max_volume_tvl_ratio": "100",
-      "min_age_days": "14",
-      "min_coverage": "0.7",
-      "min_tvl_usd": "50000",
-      "range_halfwidth_pct": "10",
-      "rebalance_slippage_bps": "5",
-      "reference_position_usd": "1000",
-      "tx_cost_usd": "0.01",
-      "txs_per_rebalance": "2"
-     },
-     "caveats": [
-      "past fees are divided by the CURRENT TVL (no TVL history exists)",
-      "range exits use hourly closes and under-count intra-hour excursions",
-      "impermanent loss is not included in this yield; see the paper LP engine"
-     ],
-     "conservative_daily_fee_yield_pct": "0.0000",
-     "cost_per_rebalance_usd": "1.2700",
-     "label": "ESTIMATED",
-     "median_daily_fee_tvl_at_current_tvl_pct": "0.0000",
-     "net_daily_yield_pct": null,
-     "range_exit_halfwidth_pct": "10",
-     "range_exits_per_day": null,
-     "realized_daily_volatility_pct": null,
-     "rebalance_cost_per_day_pct": null,
-     "yield_basis": "pool-average fee/TVL; concentration uplift of a narrow range NOT modelled"
-    },
-    "exclusions": [
-     "insufficient data to estimate net yield"
-    ],
-    "fetched_at": "2026-12-21T06:25:42Z",
-    "flags": [
-     "USDC: freeze authority enabled (verified token)"
-    ],
-    "notes": [],
-    "observed": {
-     "base_fee_pct": "0.2000",
-     "bin_step": 20,
-     "dynamic_fee_pct": "0.0000",
-     "fee_tvl_24h_pct": "0.0000",
-     "fees_24h_usd": "0.0000",
-     "history": {
-      "coverage": "1.0000",
-      "daily_buckets": 15,
-      "daily_fee_variation": null,
-      "days_with_volume": 0,
-      "hourly_candles": 0,
-      "label": "API_HISTORICAL",
-      "median_daily_fees_usd": "0.0000",
-      "price_range_pct": null
-     },
-     "label": "API_OBSERVED",
-     "pool_age_days": 47,
-     "provider_apr_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "provider_apy_pct_NOT_USED_FOR_RANKING": "0.0000",
-     "tvl_usd": "316368.8172",
-     "volume_24h_usd": "0.0000",
-     "volume_to_tvl_24h": "0.0000"
-    },
-    "pair": "INF-USDC",
-    "scenarios": {
-     "label": "SCENARIO_NOT_FORECAST",
-     "net_daily_yield_pct_if_100pct_persists": null,
-     "net_daily_yield_pct_if_25pct_persists": null,
-     "net_daily_yield_pct_if_50pct_persists": null,
-     "note": "arithmetic on the conservative observed yield; future yield may be zero"
-    },
-    "score": null,
-    "score_components": {},
-    "status": "EXCLUDED"
-   }
   }
  ],
  "schema": 1,
  "source": "dlmm.datapi.meteora.ag",
- "taken_at": "2026-12-21T06:25:42+00:00"
+ "taken_at": "2026-12-21T12:21:44+00:00"
 }
