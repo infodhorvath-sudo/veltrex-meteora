@@ -4,60 +4,60 @@ title: Meteora DLMM pools, advertised APY vs after costs
 
 # Meteora DLMM pools: advertised APY vs fee yield after costs
 
-Snapshot 2026-12-24 (UTC), top 50 pools by TVL. Updated daily. Dataset: 23 daily file(s) in [`docs/data/`](https://github.com/infodhorvath-sudo/veltrex-meteora/tree/main/docs/data).
+Snapshot 2026-12-25 (UTC), top 50 pools by TVL. Updated daily. Dataset: 24 daily file(s) in [`docs/data/`](https://github.com/infodhorvath-sudo/veltrex-meteora/tree/main/docs/data).
 
 | Pair | TVL, USD | Advertised APY, % per year | Fee yield, 14 d median, % per year | After rebalancing costs, % per year | Range exits / day | Hourly data, 7 d | Status |
 |---|---:|---:|---:|---:|---:|---:|---|
-| [YZY-USDC](https://app.meteora.ag/dlmm/DQ9weJhfiU4iL5LUoeshDrm5KxDHCMiSbnnKJz7buMcf) | 37,617,155 | 0.0 | 0.0 | 0.0 | 0.00 | 100.00 % | RANKED |
-| [arc-USDC](https://app.meteora.ag/dlmm/DW2QC5ychRKmA3YpY6eWetxt1YdMK8hir3vNjNjRW6i9) | 8,886,556 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
-| [ANTFUN-USDT](https://app.meteora.ag/dlmm/54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ) | 7,439,274 | 0.2 | 0.3 | -2.0 | 0.14 | 100.00 % | RANKED |
-| [MELANIA-USDC](https://app.meteora.ag/dlmm/9DiruRpjnAnzhn6ts5HGLouHtJrT1JGsPbXNYCrFz2ad) | 6,521,792 | 0.2 | 0.2 | 0.2 | 0.00 | 100.00 % | RANKED |
-| [JupUSD-USDC](https://app.meteora.ag/dlmm/DZ2vZJMLKt1cExzyFeyoGV3panTJufRFMiLXJKSa2mPP) | 3,773,288 | 0.0 | 0.3 | 0.0 | 0.00 | 100.00 % | RANKED |
-| [TRUMP-USDC](https://app.meteora.ag/dlmm/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9) | 3,204,451 | 8.4 | 10.0 | 4.1 | 0.14 | 100.00 % | RANKED |
-| [MU-USDC](https://app.meteora.ag/dlmm/13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5) | 3,196,333 | 44.1 | 65.0 | 36.5 | 0.00 | 100.00 % | RANKED |
-| [TRUMP-USDC](https://app.meteora.ag/dlmm/9d9mb8kooFfaD3SctgZtkxQypkshx6ezhbKio89ixyy2) | 2,761,803 | 0.0 | 0.0 | 0.0 | 0.00 | 38.10 % | RANKED |
-| [SOL-USDC](https://app.meteora.ag/dlmm/5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6) | 2,288,113 | 56.8 | 63.8 | 45.0 | 0.00 | 100.00 % | RANKED |
-| [FO-USDT](https://app.meteora.ag/dlmm/AXXo7N2gcLeVyo8nDsN99UW8Fv6NCsa2DP21WD3SKtM3) | 2,255,420 | 0.2 | 0.1 | -6.5 | 0.14 | 100.00 % | RANKED |
-| [CTM-SOL](https://app.meteora.ag/dlmm/JCLQiP7t1uxHiZHPotpUoVvPFFE48UxpkXHsVJJJvUrJ) | 2,013,913 | 0.5 | 0.5 | -2.8 | 0.29 | 100.00 % | RANKED |
-| [SOL-USDC](https://app.meteora.ag/dlmm/BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y) | 2,008,390 | 51.5 | 47.2 | 41.6 | 0.00 | 100.00 % | RANKED |
-| [BP-USDC](https://app.meteora.ag/dlmm/6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd) | 2,002,988 | 12.8 | 6.0 | -1.9 | 0.14 | 100.00 % | RANKED |
-| [HYPE-SOL](https://app.meteora.ag/dlmm/81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA) | 1,969,347 | 72.0 | 54.6 | 54.3 | 0.00 | 100.00 % | RANKED |
-| [SKHY-USDC](https://app.meteora.ag/dlmm/DPAU7wDyMXDgNAfzQYMfyNqmTjzcoRsSPA2LeGH71hgi) | 1,897,552 | 3.8 | 12.6 | 3.8 | 0.00 | 100.00 % | RANKED |
-| [JUP-SOL](https://app.meteora.ag/dlmm/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg) | 1,415,631 | 30.4 | 24.9 | 24.9 | 0.00 | 98.21 % | RANKED |
-| [PENGU-USDC](https://app.meteora.ag/dlmm/DdMA1cHcHEqYfttc1z1sJEY978CcU1pyjNuTWTNmdvzU) | 1,369,381 | 0.4 | 0.1 | 0.1 | 0.00 | 100.00 % | RANKED |
-| [cbBTC-USDC](https://app.meteora.ag/dlmm/7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r) | 1,361,180 | 35.4 | 42.4 | 30.3 | 0.00 | 100.00 % | RANKED |
-| [SOL-USDC](https://app.meteora.ag/dlmm/BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh) | 1,297,148 | 27.0 | 23.8 | 23.8 | 0.00 | 100.00 % | RANKED |
-| [HYPE-USDC](https://app.meteora.ag/dlmm/ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB) | 1,254,941 | 74.6 | 71.4 | 55.8 | 0.00 | 100.00 % | RANKED |
-| [USDe-USDG](https://app.meteora.ag/dlmm/2QE3DepmF4kye9Y9Yh6AXEYUarRsoUFGzdoJhAa9BBQ6) | 1,021,255 | 0.0 | 0.0 | 0.0 | 0.00 | 88.10 % | RANKED |
-| [PUMP-SOL](https://app.meteora.ag/dlmm/HbjYfcWZBjCBYTJpZkLGxqArVmZVu3mQcRudb6Wg1sVh) | 1,011,830 | 94.1 | 20.0 | 13.3 | 0.14 | 100.00 % | RANKED |
-| [SPCX-USDC](https://app.meteora.ag/dlmm/7nVQtYQipN564E9oBi6yZFGox4WL6CR4zsLyYipqgTWu) | 1,006,925 | 49.2 | 17.8 | 17.8 | 0.00 | 97.62 % | RANKED |
-| [PUMP-USDC](https://app.meteora.ag/dlmm/9SMp4yLKGtW9TnLimfVPkDARsyNSfJw43WMke4r7KoZj) | 934,001 | 9.9 | 1.9 | -18.0 | 0.43 | 100.00 % | RANKED |
-| [MU-USDC](https://app.meteora.ag/dlmm/9JP6Tavze8innkv5sQHaNFpEF4WQZyQQcZY97hYM8BgA) | 781,085 | 3.3 | 7.4 | 3.2 | 0.00 | 94.05 % | RANKED |
-| [SLC-USDC](https://app.meteora.ag/dlmm/FtMJoFr6ShjnkSGGZYXxJg21q46ztQBgoPmuvoRW2rnN) | 704,152 | 2.6 | 8.7 | 2.6 | 0.00 | 100.00 % | RANKED |
-| [ZORA-USDC](https://app.meteora.ag/dlmm/8JdFW78z26cFbfdcKpipSCAbC62ugxycT4s4B6To38kZ) | 690,826 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
-| [SOL-USDC](https://app.meteora.ag/dlmm/GJA5EuRNESccQ86yTzBNKNz2JxMZhW6Z6xbmQyk7mLjQ) | 689,081 | 0.0 | 0.0 | -28.3 | 0.15 | 97.02 % | RANKED |
-| [tKalshi-USDC](https://app.meteora.ag/dlmm/CGYxcqLiJEoYapZrU7uVGBGfEE15pXDV4mB9AQ8Fsuff) | 684,339 | 0.1 | 0.2 | 0.1 | 0.00 | 100.00 % | RANKED |
-| [JitoSOL-SOL](https://app.meteora.ag/dlmm/BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U) | 626,228 | 1.9 | 0.5 | 0.5 | 0.00 | 100.00 % | RANKED |
-| [ANT-SPCX](https://app.meteora.ag/dlmm/8Md1op47WS2gUbddVMHF4HnoRcenjWGqQCc2uocVKpqR) | 604,639 | 441.2 | 147.3 | 140.7 | 0.14 | 100.00 % | RANKED |
-| [tSpaceX-USDC](https://app.meteora.ag/dlmm/8obGpjiUu7QTJHK58YHCoz5HxobmrVP2x5zpMZu3c4BT) | 589,934 | 1.2 | 1.9 | 1.2 | 0.00 | 100.00 % | RANKED |
-| [ANT-USDC](https://app.meteora.ag/dlmm/7VwJchiKpGR1W3AiDiwDWwV5V2eLjaxeCBGH6cA5Ax9d) | 568,380 | 26.5 | 58.4 | -20.1 | 0.43 | 99.40 % | RANKED |
-| [tOpenAI-USDC](https://app.meteora.ag/dlmm/2ZWxT3niYjyudmDMDVar9ajNE42RkwYdzZBh6TiMuKQY) | 526,356 | 2.3 | 0.2 | 0.2 | 0.00 | 100.00 % | RANKED |
-| [PAIN-SOL](https://app.meteora.ag/dlmm/CopraAQegh7HohkLgYayjoRENXsf66eYaDtwFpbr8zRZ) | 501,598 | 0.0 | 0.0 | 0.0 | 0.00 | 99.40 % | RANKED |
-| [ORE-USDC](https://app.meteora.ag/dlmm/C7hF6MvQwErhsf1KrFvnKzdArb9PsofFiwZdipo9c7cz) | 488,946 | 8.5 | 11.6 | -3.6 | 0.14 | 100.00 % | RANKED |
-| [cbBTC-LBTC](https://app.meteora.ag/dlmm/2gdjgchz31VdaAxmERiAbTAJbzAtGBei7LAwAMV45P1M) | 482,394 | 0.0 | 0.1 | 0.0 | 0.00 | 98.81 % | RANKED |
-| [PUMP-SOL](https://app.meteora.ag/dlmm/2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd) | 481,688 | 172.1 | 20.1 | 16.1 | 0.14 | 100.00 % | RANKED |
-| [ZORA-SOL](https://app.meteora.ag/dlmm/3LxKhPQNQ4ovrFybWn2rZJYxQqNufVrFcvDBiNijpsE6) | 475,710 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
-| [MET-SOL](https://app.meteora.ag/dlmm/AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x) | 473,330 | 63.0 | 27.3 | 14.1 | 0.29 | 100.00 % | RANKED |
-| [SOL-HYPE](https://app.meteora.ag/dlmm/6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8) | 467,310 | 113.2 | 97.2 | 75.8 | 0.00 | 100.00 % | RANKED |
-| [QQQ-USDC](https://app.meteora.ag/dlmm/GMAV6P35r8mrUdiE8jJBjK6QzAMKQeTAuN1dbMAGsAZX) | 450,995 | 5.3 | 8.3 | 5.2 | 0.00 | 92.26 % | RANKED |
-| [SCS-USDC](https://app.meteora.ag/dlmm/HqLAEAU9AzZYoGejDmCd4yTXjcgKPR1oAfSbEtQCnCLG) | 448,599 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
-| [ZEC-USDC](https://app.meteora.ag/dlmm/9ToMYnmEeYKc1AWYAFo8yjPKM1bt3vPhgw1U6qh9RxBd) | 444,913 | 353.8 | 39.6 | 6.5 | 0.71 | 100.00 % | RANKED |
-| [SNS-USDC](https://app.meteora.ag/dlmm/37ihwoH4Pe2NDTVNfoWGzgJHTFKRn7jkWAc8StRNXVAa) | 435,677 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
-| [NOMU-USDC](https://app.meteora.ag/dlmm/DCBSNEoMX5i712qKXHyhPYTQPTWmbKcP7Dh6zjeZnyGT) | 395,479 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
-| [STONK-SOL](https://app.meteora.ag/dlmm/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX) | 394,574 | 135.5 | 160.4 | 72.5 | 0.29 | 100.00 % | RANKED |
-| [ANT-SOL](https://app.meteora.ag/dlmm/XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD) | 391,995 | 1,252.9 | 170.9 | 160.3 | 0.29 | 100.00 % | RANKED |
-| [NVDA-USDC](https://app.meteora.ag/dlmm/AT2TVoJHLrT2N8c7bvEPp1km8tpjNdtSmeXZPPLBVSGQ) | 391,855 | 17.5 | 26.1 | -6.4 | 0.15 | 93.45 % | RANKED |
-| [CARDS-USDC](https://app.meteora.ag/dlmm/DL3WhGJRCuKJPcE95YRJxHbRer5ofqc6QzxEC1rRajK3) | 371,878 | 2.0 | 2.7 | 2.0 | 0.00 | 97.62 % | RANKED |
+| [YZY-USDC](https://app.meteora.ag/dlmm/DQ9weJhfiU4iL5LUoeshDrm5KxDHCMiSbnnKJz7buMcf) | 37,621,061 | 0.0 | 0.0 | 0.0 | 0.00 | 99.40 % | RANKED |
+| [arc-USDC](https://app.meteora.ag/dlmm/DW2QC5ychRKmA3YpY6eWetxt1YdMK8hir3vNjNjRW6i9) | 8,887,652 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [ANTFUN-USDT](https://app.meteora.ag/dlmm/54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ) | 7,423,178 | 0.2 | 0.3 | -2.0 | 0.14 | 100.00 % | RANKED |
+| [MELANIA-USDC](https://app.meteora.ag/dlmm/9DiruRpjnAnzhn6ts5HGLouHtJrT1JGsPbXNYCrFz2ad) | 6,522,527 | 0.1 | 0.2 | 0.1 | 0.00 | 100.00 % | RANKED |
+| [JupUSD-USDC](https://app.meteora.ag/dlmm/DZ2vZJMLKt1cExzyFeyoGV3panTJufRFMiLXJKSa2mPP) | 3,773,612 | 0.1 | 0.2 | 0.1 | 0.00 | 100.00 % | RANKED |
+| [TRUMP-USDC](https://app.meteora.ag/dlmm/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9) | 3,245,729 | 8.6 | 8.1 | 8.1 | 0.00 | 100.00 % | RANKED |
+| [MU-USDC](https://app.meteora.ag/dlmm/13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5) | 3,187,225 | 23.9 | 63.4 | 21.4 | 0.00 | 100.00 % | RANKED |
+| [TRUMP-USDC](https://app.meteora.ag/dlmm/9d9mb8kooFfaD3SctgZtkxQypkshx6ezhbKio89ixyy2) | 2,762,132 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [SOL-USDC](https://app.meteora.ag/dlmm/5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6) | 2,339,454 | 121.1 | 62.4 | 59.9 | 0.14 | 100.00 % | RANKED |
+| [FO-USDT](https://app.meteora.ag/dlmm/AXXo7N2gcLeVyo8nDsN99UW8Fv6NCsa2DP21WD3SKtM3) | 2,260,148 | 0.2 | 0.1 | -6.6 | 0.14 | 98.81 % | RANKED |
+| [SOL-USDC](https://app.meteora.ag/dlmm/BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y) | 2,071,682 | 111.7 | 45.7 | 41.7 | 0.14 | 100.00 % | RANKED |
+| [CTM-SOL](https://app.meteora.ag/dlmm/JCLQiP7t1uxHiZHPotpUoVvPFFE48UxpkXHsVJJJvUrJ) | 2,055,083 | 0.4 | 0.5 | -2.9 | 0.29 | 100.00 % | RANKED |
+| [HYPE-SOL](https://app.meteora.ag/dlmm/81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA) | 2,030,626 | 82.4 | 54.7 | 54.7 | 0.00 | 100.00 % | RANKED |
+| [BP-USDC](https://app.meteora.ag/dlmm/6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd) | 1,998,425 | 12.0 | 6.1 | -1.9 | 0.14 | 100.00 % | RANKED |
+| [SKHY-USDC](https://app.meteora.ag/dlmm/DPAU7wDyMXDgNAfzQYMfyNqmTjzcoRsSPA2LeGH71hgi) | 1,883,634 | 1.5 | 9.2 | 1.5 | 0.00 | 99.40 % | RANKED |
+| [JUP-SOL](https://app.meteora.ag/dlmm/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg) | 1,421,520 | 37.9 | 24.8 | 24.8 | 0.00 | 100.00 % | RANKED |
+| [PENGU-USDC](https://app.meteora.ag/dlmm/DdMA1cHcHEqYfttc1z1sJEY978CcU1pyjNuTWTNmdvzU) | 1,376,325 | 0.2 | 0.1 | 0.1 | 0.00 | 100.00 % | RANKED |
+| [cbBTC-USDC](https://app.meteora.ag/dlmm/7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r) | 1,321,823 | 59.2 | 43.7 | 41.2 | 0.14 | 100.00 % | RANKED |
+| [SOL-USDC](https://app.meteora.ag/dlmm/BVRbyLjjfSBcoyiYFuxbgKYnWuiFaF9CSXEa5vdSZ9Hh) | 1,306,985 | 34.2 | 23.6 | 17.0 | 0.14 | 100.00 % | RANKED |
+| [HYPE-USDC](https://app.meteora.ag/dlmm/ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB) | 1,282,081 | 77.1 | 69.4 | 50.6 | 0.14 | 100.00 % | RANKED |
+| [PUMP-SOL](https://app.meteora.ag/dlmm/HbjYfcWZBjCBYTJpZkLGxqArVmZVu3mQcRudb6Wg1sVh) | 1,053,199 | 118.9 | 20.3 | 13.7 | 0.14 | 100.00 % | RANKED |
+| [USDe-USDG](https://app.meteora.ag/dlmm/2QE3DepmF4kye9Y9Yh6AXEYUarRsoUFGzdoJhAa9BBQ6) | 1,021,414 | 0.0 | 0.0 | 0.0 | 0.00 | 95.83 % | RANKED |
+| [SPCX-USDC](https://app.meteora.ag/dlmm/7nVQtYQipN564E9oBi6yZFGox4WL6CR4zsLyYipqgTWu) | 1,007,154 | 18.2 | 16.6 | 16.6 | 0.00 | 98.81 % | RANKED |
+| [PUMP-USDC](https://app.meteora.ag/dlmm/9SMp4yLKGtW9TnLimfVPkDARsyNSfJw43WMke4r7KoZj) | 967,140 | 69.4 | 2.2 | -24.3 | 0.57 | 100.00 % | RANKED |
+| [MU-USDC](https://app.meteora.ag/dlmm/9JP6Tavze8innkv5sQHaNFpEF4WQZyQQcZY97hYM8BgA) | 774,020 | 1.9 | 5.6 | 1.9 | 0.00 | 98.21 % | RANKED |
+| [SOL-USDC](https://app.meteora.ag/dlmm/GJA5EuRNESccQ86yTzBNKNz2JxMZhW6Z6xbmQyk7mLjQ) | 692,626 | 0.0 | 0.0 | -30.8 | 0.16 | 89.29 % | RANKED |
+| [ZORA-USDC](https://app.meteora.ag/dlmm/8JdFW78z26cFbfdcKpipSCAbC62ugxycT4s4B6To38kZ) | 690,850 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [tKalshi-USDC](https://app.meteora.ag/dlmm/CGYxcqLiJEoYapZrU7uVGBGfEE15pXDV4mB9AQ8Fsuff) | 684,404 | 0.1 | 0.2 | 0.1 | 0.00 | 100.00 % | RANKED |
+| [SLC-USDC](https://app.meteora.ag/dlmm/FtMJoFr6ShjnkSGGZYXxJg21q46ztQBgoPmuvoRW2rnN) | 673,851 | 5.5 | 8.3 | -3.9 | 0.14 | 100.00 % | RANKED |
+| [JitoSOL-SOL](https://app.meteora.ag/dlmm/BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U) | 669,546 | 0.4 | 0.5 | 0.4 | 0.00 | 100.00 % | RANKED |
+| [ANT-SPCX](https://app.meteora.ag/dlmm/8Md1op47WS2gUbddVMHF4HnoRcenjWGqQCc2uocVKpqR) | 596,647 | 132.1 | 146.4 | 77.7 | 0.14 | 100.00 % | RANKED |
+| [tSpaceX-USDC](https://app.meteora.ag/dlmm/8obGpjiUu7QTJHK58YHCoz5HxobmrVP2x5zpMZu3c4BT) | 585,924 | 1.3 | 1.7 | 1.3 | 0.00 | 100.00 % | RANKED |
+| [ANT-USDC](https://app.meteora.ag/dlmm/7VwJchiKpGR1W3AiDiwDWwV5V2eLjaxeCBGH6cA5Ax9d) | 569,345 | 6.2 | 54.9 | -37.9 | 0.43 | 98.81 % | RANKED |
+| [tOpenAI-USDC](https://app.meteora.ag/dlmm/2ZWxT3niYjyudmDMDVar9ajNE42RkwYdzZBh6TiMuKQY) | 526,388 | 0.2 | 0.2 | 0.2 | 0.00 | 100.00 % | RANKED |
+| [PAIN-SOL](https://app.meteora.ag/dlmm/CopraAQegh7HohkLgYayjoRENXsf66eYaDtwFpbr8zRZ) | 513,069 | 0.0 | 0.0 | 0.0 | 0.00 | 95.24 % | RANKED |
+| [PUMP-SOL](https://app.meteora.ag/dlmm/2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd) | 500,139 | 205.0 | 19.4 | 15.4 | 0.14 | 100.00 % | RANKED |
+| [cbBTC-LBTC](https://app.meteora.ag/dlmm/2gdjgchz31VdaAxmERiAbTAJbzAtGBei7LAwAMV45P1M) | 497,766 | 0.0 | 0.0 | 0.0 | 0.00 | 91.67 % | RANKED |
+| [ORE-USDC](https://app.meteora.ag/dlmm/C7hF6MvQwErhsf1KrFvnKzdArb9PsofFiwZdipo9c7cz) | 487,569 | 8.5 | 11.7 | 8.1 | 0.00 | 100.00 % | RANKED |
+| [ZORA-SOL](https://app.meteora.ag/dlmm/3LxKhPQNQ4ovrFybWn2rZJYxQqNufVrFcvDBiNijpsE6) | 480,921 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [SOL-HYPE](https://app.meteora.ag/dlmm/6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8) | 461,640 | 266.3 | 98.4 | 98.4 | 0.00 | 100.00 % | RANKED |
+| [MET-SOL](https://app.meteora.ag/dlmm/AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x) | 460,717 | 121.4 | 28.1 | 28.1 | 0.00 | 100.00 % | RANKED |
+| [QQQ-USDC](https://app.meteora.ag/dlmm/GMAV6P35r8mrUdiE8jJBjK6QzAMKQeTAuN1dbMAGsAZX) | 451,017 | 0.0 | 7.7 | 0.0 | 0.00 | 94.64 % | RANKED |
+| [SCS-USDC](https://app.meteora.ag/dlmm/HqLAEAU9AzZYoGejDmCd4yTXjcgKPR1oAfSbEtQCnCLG) | 448,646 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [SNS-USDC](https://app.meteora.ag/dlmm/37ihwoH4Pe2NDTVNfoWGzgJHTFKRn7jkWAc8StRNXVAa) | 435,690 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [ANT-SOL](https://app.meteora.ag/dlmm/XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD) | 413,178 | 870.1 | 172.5 | 172.5 | 0.00 | 100.00 % | RANKED |
+| [STONK-SOL](https://app.meteora.ag/dlmm/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX) | 412,541 | 520.5 | 153.4 | 140.2 | 0.29 | 100.00 % | RANKED |
+| [NVDA-USDC](https://app.meteora.ag/dlmm/AT2TVoJHLrT2N8c7bvEPp1km8tpjNdtSmeXZPPLBVSGQ) | 396,081 | 9.7 | 25.8 | 9.2 | 0.00 | 94.64 % | RANKED |
+| [NOMU-USDC](https://app.meteora.ag/dlmm/DCBSNEoMX5i712qKXHyhPYTQPTWmbKcP7Dh6zjeZnyGT) | 395,527 | 0.0 | 0.0 | - | - | 0.00 % | excluded: insufficient data to estimate net yield |
+| [CARDS-USDC](https://app.meteora.ag/dlmm/DL3WhGJRCuKJPcE95YRJxHbRer5ofqc6QzxEC1rRajK3) | 386,380 | 2.1 | 2.8 | 2.1 | 0.00 | 91.67 % | RANKED |
+| [USDC-SANC](https://app.meteora.ag/dlmm/F1KKNyUCsQcZLRjwQ4abX6Ri8gDAQ46nHwSHFKA5sFQv) | 367,339 | 47.0 | 12.6 | 5.9 | 0.14 | 100.00 % | RANKED |
 
 ## How to read it
 
